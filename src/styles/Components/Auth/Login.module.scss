@@ -9,11 +9,8 @@
 }
 
 .login_left_bk {
-  // color: white;
   height: 100%;
-  // background-repeat: no-repeat;
-  // background-size: contain;
-  // background-image: url(/assets/images/login_bk_logo.png);
+  background: #f9f9f9;
   z-index: -2;
 }
 .login_right_container {
@@ -57,13 +54,6 @@
 }
 
 .loginLogo {
-  width: auto;
+  width: 570px;
   height: auto;
-}
-
-@media (max-width: 1000px) {
-  .loginLogo {
-    width: 100px;
-    width: 100px;
-  }
 }

@@ -1,0 +1,150 @@
+[
+  {
+    "slug": "all-regions",
+    "name": "All Regions"
+  },
+  {
+    "slug": "delhi-region",
+    "name": "Delhi"
+  },
+  {
+    "slug": "andhra-pradesh",
+    "name": "Andhra Pradesh"
+  },
+  {
+    "slug": "assam",
+    "name": "Assam"
+  },
+  {
+    "slug": "bihar",
+    "name": "Bihar"
+  },
+  {
+    "slug": "chandigarh-region",
+    "name": "Chandigarh"
+  },
+  {
+    "slug": "chhattisgarh",
+    "name": "Chhattisgarh"
+  },
+  {
+    "slug": "dadra-nagar-haveli",
+    "name": "Dadra and Nagar Haveli"
+  },
+  {
+    "slug": "gujarat",
+    "name": "Gujarat"
+  },
+  {
+    "slug": "haryana",
+    "name": "Haryana"
+  },
+  {
+    "slug": "jharkhand",
+    "name": "Jharkhand"
+  },
+  {
+    "slug": "karnataka",
+    "name": "Karnataka"
+  },
+  {
+    "slug": "kerala-region",
+    "name": "Kerala"
+  },
+  {
+    "slug": "madhya-pradesh",
+    "name": "Madhya Pradesh"
+  },
+  {
+    "slug": "maharashtra",
+    "name": "Maharashtra"
+  },
+  {
+    "slug": "nagaland",
+    "name": "Nagaland"
+  },
+  {
+    "slug": "odisha",
+    "name": "Odisha"
+  },
+  {
+    "slug": "punjab",
+    "name": "Punjab"
+  },
+  {
+    "slug": "rajasthan",
+    "name": "Rajasthan"
+  },
+  {
+    "slug": "tamil-nadu",
+    "name": "Tamil Nadu"
+  },
+  {
+    "slug": "telangana",
+    "name": "Telangana"
+  },
+  {
+    "slug": "uttar-pradesh",
+    "name": "Uttar Pradesh"
+  },
+  {
+    "slug": "uttarakhand",
+    "name": "Uttarakhand"
+  },
+  {
+    "slug": "west-bengal",
+    "name": "West Bengal"
+  },
+  {
+    "slug": "goa-region",
+    "name": "Goa"
+  },
+  {
+    "slug": "jammu-kashmir",
+    "name": "Jammu and Kashmir"
+  },
+  {
+    "slug": "himachal-pradesh",
+    "name": "Himachal Pradesh"
+  },
+  {
+    "slug": "arunachal-pradesh",
+    "name": "Arunachal Pradesh"
+  },
+  {
+    "slug": "manipur",
+    "name": "Manipur"
+  },
+  {
+    "slug": "meghalaya",
+    "name": "Meghalaya"
+  },
+  {
+    "slug": "mizoram",
+    "name": "Mizoram"
+  },
+  {
+    "slug": "sikkim",
+    "name": "Sikkim"
+  },
+  {
+    "slug": "tripura",
+    "name": "Tripura"
+  },
+  {
+    "slug": "andaman-and-nicobar-islands",
+    "name": "Andaman and Nicobar Islands"
+  },
+  {
+    "slug": "ladakh",
+    "name": "Ladakh"
+  },
+  {
+    "slug": "lakshadweep",
+    "name": "Lakshadweep"
+  },
+  {
+    "slug": "pondicherry-region",
+    "name": "Pondicherry"
+  }
+]

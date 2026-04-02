@@ -1,70 +1,53 @@
-import { useJsApiLoader } from '@react-google-maps/api';
-import React, { useCallback, useContext } from 'react';
+import React, { useContext, useCallback, useEffect } from 'react';
+import Cookies from 'js-cookie';
 
-import settings from '@/settings.js';
-import { toastr } from '@/utils/helpers';
+import { api } from '@/utils/axiosInterceptor';
+import { KEYPAIR } from '@/types/interfaces';
 
-import { useAlert } from './alert';
+import { useCommonReducer } from './reducer';
 
 // import { reducer, initialState } from './reducer';
 
 interface Props {
   children: JSX.Element | JSX.Element[];
 }
-interface VALIDATEZIPCODE {
-  (postalCode: string, locality: string): Promise<boolean>;
-}
-interface ALERT {
-  toast: (title: string, icon: any) => void;
-}
+
 interface CONTEXTVALUE {
-  alert: ALERT;
-  validateZipCode: VALIDATEZIPCODE;
+  state: any;
+  dispatch: React.Dispatch<KEYPAIR>;
+  getUserData: () => Promise<boolean>;
 }
 
 const AppContext = React.createContext<CONTEXTVALUE | null>(null);
 export const AppProvider = ({ children }: Props) => {
-  const { isLoaded } = useJsApiLoader({
-    googleMapsApiKey: settings.googleAPIKey,
-    libraries: ['places'],
-  });
-  const alert: ALERT = useAlert();
+  const { state, dispatch } = useCommonReducer();
 
-  const validateZipCode: VALIDATEZIPCODE = useCallback(
-    async (postalCode, locality): Promise<boolean> => {
-      try {
-        if (isLoaded) {
-          const geocode = new window.google.maps.Geocoder();
-          if (geocode) {
-            const geoLocation = await geocode.geocode({
-              address: postalCode,
-            });
-            if (geoLocation) {
-              if (geoLocation.results?.length) {
-                const addressComponent = geoLocation.results[0].address_components;
-                const addressLocality = addressComponent.filter((adr: { types: string | string[] }) =>
-                  adr.types.includes('locality'),
-                );
-                if (addressLocality.length) {
-                  if (addressLocality[0].long_name === locality) {
-                    return true;
-                  } else {
-                    toastr("Postal Zipcode doesn't match with Locality City", 'warning');
-                  }
-                }
-              }
-            }
-          }
-          return false;
-        } else return false;
-      } catch (error: any) {
-        if (error?.message) toastr(error.message, 'warning');
-        return false;
+  const getUserData = useCallback(async () => {
+    try {
+      const res: ReturnType<any> = await api(`${process.env.BACKEND_API_URL}auth/get-user-details`, 'GET');
+      if (res.status) {
+        const resData: any = res.data;
+        dispatch({ user: resData });
+        return true;
       }
-    },
-    [isLoaded],
-  );
-  const value: CONTEXTVALUE = { alert, validateZipCode };
+      return false;
+    } catch (error: any) {
+      return false;
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+  const init = useCallback(() => {
+    const token = Cookies.get('token') || '';
+    if (token) getUserData();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  useEffect(() => {
+    init();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  const value: CONTEXTVALUE = { state, dispatch, getUserData };
   return <AppContext.Provider value={value}>{children}</AppContext.Provider>;
 };
 
@@ -77,7 +60,3 @@ export function useApp() {
 }
 export { useRequest } from './request';
 export { useLoading } from './Loader';
-export { useJSONDirection } from '../Default/Maps/JSONDirection';
-export function useSettings() {
-  return settings;
-}

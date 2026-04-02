@@ -28,6 +28,7 @@ export class ErrorBoundary extends React.Component<PROPS, STATES> {
   }
 
   componentDidCatch(error: any, errorInfo: any) {
+    console.log(error);
     // You can also log the error to an error reporting service
     // logErrorToMyService(error, errorInfo);
     this.setState(prev => ({

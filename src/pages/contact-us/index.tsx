@@ -1,25 +1,43 @@
-// Components
-import dynamic from 'next/dynamic';
+import Head from 'next/head';
 
-import { SuspenseLoader } from '@/components/App/Loader';
-
-// Components
-const ContactUs = dynamic(() => import('@/Layout/ContactUs'), {
-  loading: () => <SuspenseLoader color={'#002e6e'} />,
-  ssr: false,
-});
+import ContactUs from '@/Layout/StaticPage/ContactUs';
 
 function Index() {
+  const homePage = {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    name: '247torax #1 Escort Classified Site | Call Girl in India | Contact Us',
+    description:
+      'Meet with the high-profile call girls in your city. Find the call girl in Chennai, Bangalore, Hyderabad, Jaipur, Pune, Mumbai, Udaipur. POST YOUR AD absolutely FREE!',
+    url: process.env.REACT_BASE_URL + '/contact-us',
+  };
   return (
     <>
+      <Head>
+        <title>{homePage.name}</title>
+        <meta name="description" content={homePage.description} />
+        <meta
+          name="keyword"
+          content={
+            'Call girl Chennai, Call girl in Bangalore, Hyderabad call girl, Escort service Jaipur, Call girl Pune, Call girl in Mumbai, Udaipur call girl, Escort service Jaipur'
+          }
+        />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(homePage) }}></script>
+      </Head>
+
       <ContactUs />
     </>
   );
 }
-
-Index.auth = true;
-
+Index.auth = false;
 Index.meta = {
-  title: 'Contact Us Request',
+  siteUrl: process.env.REACT_BASE_URL + '/contact-us',
+  locale: 'en_us',
+  ogTitle: 'Adult Classified site in India - 247torax',
+  ogType: 'website',
+  ogUrl: process.env.REACT_BASE_URL + '/contact-us',
+  siteName: '247torax',
+  ogDescription:
+    'Meet with the high-profile call girls in your city. Find the call girl in Chennai, Bangalore, Hyderabad, Jaipur, Pune, Mumbai, Udaipur. POST YOUR AD absolutely FREE!',
 };
 export default Index;

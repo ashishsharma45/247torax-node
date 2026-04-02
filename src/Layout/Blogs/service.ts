@@ -1,13 +1,14 @@
-import { ACTION } from '@/types/interfaces';
 import { api } from '@/utils/axiosInterceptor';
-import { handleErrors, toastr } from '@/utils/helpers';
-const API_URL = process.env.BACKEND_API_URL + 'blogs/';
-/* Get Blog */
+import { ACTION } from '@/types/interfaces';
+import { handleErrors } from '@/utils/handleError';
+const BLOGS_API_URL = process.env.BACKEND_API_URL + 'blogs/';
 
+/* Get Error Logs */
 //eslint-disable-next-line no-unused-vars
-export async function getBlogs(action: ACTION): Promise<unknown> {
+
+export async function GET_BLOG(action: ACTION): Promise<unknown> {
   const { payload } = action;
-  const res: ReturnType<any> = await api(`${API_URL}list`, 'POST', { data: payload });
+  const res: ReturnType<any> = await api(`${BLOGS_API_URL}list`, 'POST', { data: payload });
   if (res.status) {
     return res;
   } else {
@@ -16,59 +17,39 @@ export async function getBlogs(action: ACTION): Promise<unknown> {
   }
 }
 
-/* Create Blog */
-export async function addBlogs(action: ACTION): Promise<unknown> {
+export async function LATESt_BLOG(action: ACTION): Promise<unknown> {
   const { payload } = action;
-  const res: ReturnType<any> = await api(`${API_URL}add`, 'POST', {
-    data: payload,
-    headers: { 'Content-Type': 'multipart/form-data' },
+  const res: ReturnType<any> = await api(`${BLOGS_API_URL}latest-list`, 'POST', { data: payload });
+  if (res.status) {
+    return res;
+  } else {
+    // Handle Errors
+    if (res.errors) return handleErrors(res.errors);
+  }
+}
+
+export async function GET_BLOG_DETAILS(action: ACTION): Promise<unknown> {
+  const { payload } = action;
+  const res: ReturnType<any> = await api(`${BLOGS_API_URL}detail/${payload?.slug}`);
+  if (res.status) {
+    return res;
+  } else {
+    // Handle Errors
+    if (res.errors) return handleErrors(res.errors);
+  }
+}
+
+export async function getBlogsDescription(action: ACTION): Promise<unknown> {
+  const { payload } = action as { payload: any };
+  const res: ReturnType<any> = await fetch(`${process.env.BACKEND_URL}/v1/front/api/blogs/detail/${payload?.slug}`, {
+    method: 'GET',
+    headers: {
+      'Content-Type': 'application/json',
+    },
   });
-  if (res.status) {
-    toastr('Blog Successfully Added', 'success');
-    return res;
-  } else {
-    // Handle Errors
-    if (res.errors) return await handleErrors(res.errors);
+  if (!res.ok) {
+    const errorText = await res.text();
+    throw new Error(`HTTP error! status: ${res.status}, response: ${errorText}`);
   }
-}
-
-/* Get Blog Details*/
-export async function getBlogsDetail(action: ACTION): Promise<unknown> {
-  const { payload } = action;
-  const res: ReturnType<any> = await api(`${API_URL}detail/${payload?.id}`);
-  if (res.status) {
-    return res;
-  } else {
-    // Handle Errors
-    if (res.errors) return handleErrors(res.errors);
-  }
-}
-
-/* Update Blog */
-export async function updateBlogs(action: ACTION): Promise<unknown> {
-  const { payload } = action;
-  const res: ReturnType<any> = await api(`${API_URL}update`, 'POST', {
-    data: payload,
-    headers: { 'Content-Type': 'multipart/form-data' },
-  });
-  if (res.status) {
-    toastr('Blog Successfully Updated', 'success');
-    return res;
-  } else {
-    // Handle Errors
-    if (res.errors) return handleErrors(res.errors);
-  }
-}
-
-/* Remove Blog */
-export async function removeBlogs(action: ACTION): Promise<unknown> {
-  const { payload } = action;
-  const res: ReturnType<any> = await api(`${API_URL}remove/${payload?.id}`, 'DELETE');
-  if (res.status) {
-    toastr('Blog Successfully Removed', 'success');
-    return res;
-  } else {
-    // Handle Errors
-    if (res.errors) return handleErrors(res.errors);
-  }
+  return res?.json();
 }

@@ -26,7 +26,7 @@ module.exports = {
     ecmaVersion: 'latest',
     sourceType: 'module',
   },
-  plugins: ['react', '@typescript-eslint', 'eslint-plugin-prettier', 'import', 'simple-import-sort'],
+  plugins: ['react', '@typescript-eslint', 'eslint-plugin-prettier', 'import'],
   rules: {
     'prettier/prettier': ['error', prettierOptions],
     'no-tabs': 0,
@@ -52,7 +52,6 @@ module.exports = {
         'newlines-between': 'always',
       },
     ],
-    'simple-import-sort/imports': 'error',
   },
   overrides: [
     {

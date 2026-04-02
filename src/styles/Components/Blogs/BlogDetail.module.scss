@@ -1,0 +1,62 @@
+.BlogDetailPage {
+    padding: 40px 0 10px 0;
+    margin-top: 5% !important;
+    .BlogImg {
+        margin-bottom: 30px;
+        img {
+            border-radius: 10px;
+        }
+    }
+    .BlogDtlCont {
+        h3 {
+            font-size: 32px;
+            font-weight: 700;
+        }
+        h4 {
+            font-size: 28px;
+            font-weight: 700;
+            margin-top: 15px;
+            margin-bottom: 8px;
+        }
+        h5 {
+            font-size: 24px;
+            font-weight: 700;
+            margin-top: 15px;
+            margin-bottom: 8px;
+        }
+        h6 {
+            font-size: 20px;
+            font-weight: 700;
+            margin-top: 15px;
+            margin-bottom: 8px;
+        }
+        p {
+            font-size: 18px;
+        }
+    }
+    .TopCategoryBlog {
+        margin-top: 15px;
+        ul {
+            padding-left: 0;
+            margin-bottom: 0;
+            list-style: none; 
+            li {
+                a {
+                    border-bottom: solid 1px #ddd;
+                    color: #000;
+                    text-decoration: none;
+                    width: 100%;
+                    display: block;
+                    padding: 10px 0;
+                    font-size: 14px;
+                }
+                &:last-child {
+                    a {
+                        border-bottom: 0;
+                        padding-bottom: 0;
+                    }
+                }
+            }
+        }
+    }
+}

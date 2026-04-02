@@ -19,7 +19,6 @@ export const useWebPush = () => {
           //public vapid key
           applicationServerKey: urlBase64ToUint8Array(process.env.REACT_APP_WEB_PUSH_PUBLIC_KEY as string),
         });
-
         return subscription;
       } else {
         return null;
@@ -55,6 +54,7 @@ export const useWebPush = () => {
   };
   async function registerPeriodicNewsCheck() {
     try {
+      console.log('klg-33', navigator);
       if ('serviceWorker' in window.navigator) {
         await navigator.serviceWorker.register('/webpushworker.js', {
           scope: '/',

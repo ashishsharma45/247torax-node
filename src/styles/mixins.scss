@@ -45,24 +45,24 @@
   border-radius: $border-radius-sm;
   color: #fff;
   font-size: 16px;
-  background: $primary;
-  border-color: $primary;
+  background: $blue;
+  border-color: $blue;
   padding: 0 $space20;
   text-align: center;
   box-shadow: none;
   display: $inlineBlock;
 
   &:not(:disabled):not(.disabled):active {
-    background: $primary;
-    border-color: $primary;
+    background: $blue;
+    border-color: $blue;
     box-shadow: $none !important;
   }
 
   &:hover,
   &:focus,
   &:active {
-    background-color: $primary;
-    border-color: $primary;
+    background-color: $blue;
+    border-color: $blue;
     color: $white;
   }
 }
@@ -87,5 +87,5 @@
   font-weight: $font-weight-light;
   color: $lightGrey;
   padding: 0 $space30 0 $space10 + 5;
-  background: #fff url(/assets/images/down-arrow.svg) no-repeat center right 15px;
+  background: #fff url(/assets/img/down-arrow.svg) no-repeat center right 15px;
 }

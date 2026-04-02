@@ -1,6 +1,6 @@
-import { ACTION } from '@/types/interfaces';
 import { api } from '@/utils/axiosInterceptor';
-import { handleErrors } from '@/utils/helpers';
+import { ACTION } from '@/types/interfaces';
+import { handleErrors } from '@/utils/handleError';
 
 /* Create Fleet  User Address */
 export async function sendPushNotification(action: ACTION): Promise<unknown> {

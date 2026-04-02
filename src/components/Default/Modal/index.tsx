@@ -1,13 +1,14 @@
 import React from 'react';
-import Offcanvas from 'react-bootstrap/Offcanvas';
+import Modal from 'react-bootstrap/Modal';
 
 interface PROPS {
   id: string;
   show: boolean;
-  width?: string;
+  size: any;
   title?: string;
   children: JSX.Element | JSX.Element[];
   onClose: () => void;
+  outer?: boolean;
 }
 
 function Index(props: PROPS) {
@@ -15,22 +16,18 @@ function Index(props: PROPS) {
     if (props?.onClose) props.onClose();
   };
   return (
-    <div>
-      <Offcanvas style={{ width: props.width }} id={props.id} show={props?.show} onHide={hideModal} placement="end">
-        {props.title ? (
-          <Offcanvas.Header closeButton>
-            <Offcanvas.Title>
-              <div className="head">
-                <h3> {props.title}</h3>
-              </div>
-            </Offcanvas.Title>
-          </Offcanvas.Header>
-        ) : (
-          <></>
-        )}
-        <Offcanvas.Body>{props.children}</Offcanvas.Body>
-      </Offcanvas>
-    </div>
+    <Modal
+      id={props.id}
+      size={props?.size ?? 'sm'}
+      show={props.show}
+      onHide={hideModal}
+      backdrop="static"
+      keyboard={false}
+      centered
+    >
+      <Modal.Header closeButton={true}>{props?.title ? <Modal.Title>{props.title}</Modal.Title> : null}</Modal.Header>
+      <Modal.Body>{props.children}</Modal.Body>
+    </Modal>
   );
 }
 

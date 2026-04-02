@@ -1,13 +1,15 @@
-import { ACTION } from '@/types/interfaces';
 import { api } from '@/utils/axiosInterceptor';
-import { handleErrors, toastr } from '@/utils/helpers';
-const API_URL = process.env.BACKEND_API_URL + 'ads/';
-/* Get Ads */
+import { ACTION } from '@/types/interfaces';
+import { toastr } from '@/utils/sweetalert';
+import { handleErrors } from '@/utils/handleError';
+const ADS_API_URL = process.env.BACKEND_API_URL + 'ads/';
+const HOME_API_URL = process.env.BACKEND_API_URL + 'home/';
 
+/* Get Error Logs */
 //eslint-disable-next-line no-unused-vars
-export async function getPublishAds(action: ACTION): Promise<unknown> {
-  const { payload } = action;
-  const res: ReturnType<any> = await api(`${API_URL}publish_list`, 'POST', { data: payload });
+
+export async function getTopups(): Promise<unknown> {
+  const res: ReturnType<any> = await api(`${HOME_API_URL}get-topups`, 'POST', {});
   if (res.status) {
     return res;
   } else {
@@ -15,49 +17,10 @@ export async function getPublishAds(action: ACTION): Promise<unknown> {
     if (res.errors) return handleErrors(res.errors);
   }
 }
-export async function getPendingAds(action: ACTION): Promise<unknown> {
-  const { payload } = action;
-  const res: ReturnType<any> = await api(`${API_URL}pending_list`, 'POST', { data: payload });
-  if (res.status) {
-    return res;
-  } else {
-    // Handle Errors
-    if (res.errors) return handleErrors(res.errors);
-  }
-}
-export async function getExpiredAds(action: ACTION): Promise<unknown> {
-  const { payload } = action;
-  const res: ReturnType<any> = await api(`${API_URL}expired_list`, 'POST', { data: payload });
-  if (res.status) {
-    return res;
-  } else {
-    // Handle Errors
-    if (res.errors) return handleErrors(res.errors);
-  }
-}
-export async function getDeletedAds(action: ACTION): Promise<unknown> {
-  const { payload } = action;
-  const res: ReturnType<any> = await api(`${API_URL}deleted_list`, 'POST', { data: payload });
-  if (res.status) {
-    return res;
-  } else {
-    // Handle Errors
-    if (res.errors) return handleErrors(res.errors);
-  }
-}
-export async function getRejectedAds(action: ACTION): Promise<unknown> {
-  const { payload } = action;
-  const res: ReturnType<any> = await api(`${API_URL}rejected_list`, 'POST', { data: payload });
-  if (res.status) {
-    return res;
-  } else {
-    // Handle Errors
-    if (res.errors) return handleErrors(res.errors);
-  }
-}
+
 export async function getAds(action: ACTION): Promise<unknown> {
   const { payload } = action;
-  const res: ReturnType<any> = await api(`${API_URL}list`, 'POST', { data: payload });
+  const res: ReturnType<any> = await api(`${ADS_API_URL}list`, 'POST', { data: payload });
   if (res.status) {
     return res;
   } else {
@@ -66,27 +29,16 @@ export async function getAds(action: ACTION): Promise<unknown> {
   }
 }
 
-/* Create  Ads */
+/* Create Ads Data */
 export async function addAds(action: ACTION): Promise<unknown> {
   const { payload } = action;
-  const res: ReturnType<any> = await api(`${API_URL}add`, 'POST', {
+  const res: ReturnType<any> = await api(`${ADS_API_URL}add`, 'POST', {
     data: payload,
     headers: { 'Content-Type': 'multipart/form-data' },
   });
-  if (res.status) {
-    toastr('Ads Successfully Added', 'success');
-    return res;
-  } else {
-    // Handle Errors
-    if (res.errors) return await handleErrors(res.errors);
-  }
-}
 
-/* Get Ads Details*/
-export async function getAdsDetail(action: ACTION): Promise<unknown> {
-  const { payload } = action;
-  const res: ReturnType<any> = await api(`${API_URL}detail/${payload?.id}`);
   if (res.status) {
+    toastr('Ads Added Successfully', 'success');
     return res;
   } else {
     // Handle Errors
@@ -94,54 +46,10 @@ export async function getAdsDetail(action: ACTION): Promise<unknown> {
   }
 }
 
-/* Update Ads */
-export async function updateAds(action: ACTION): Promise<unknown> {
+export async function razorpayOrders(action: ACTION): Promise<unknown> {
   const { payload } = action;
-  const res: ReturnType<any> = await api(`${API_URL}update`, 'POST', {
-    data: payload,
-    headers: { 'Content-Type': 'multipart/form-data' },
-  });
+  const res: ReturnType<any> = await api(`${ADS_API_URL}razorpay-orders`, 'POST', { data: payload });
   if (res.status) {
-    toastr('Ads Successfully Updated', 'success');
-    return res;
-  } else {
-    // Handle Errors
-    if (res.errors) return handleErrors(res.errors);
-  }
-}
-
-/* Remove Ads */
-export async function removeAds(action: ACTION): Promise<unknown> {
-  const { payload } = action;
-  const res: ReturnType<any> = await api(`${API_URL}remove/${payload?.id}`, 'DELETE');
-  if (res.status) {
-    toastr('Ads Successfully Removed', 'success');
-    return res;
-  } else {
-    // Handle Errors
-    if (res.errors) return handleErrors(res.errors);
-  }
-}
-/* Remove Ads Image */
-export async function removeAdsImage(action: ACTION): Promise<unknown> {
-  const { payload } = action;
-  const res: ReturnType<any> = await api(`${API_URL}remove-images/${payload?.id}`, 'DELETE');
-  if (res.status) {
-    toastr('Ads Image Successfully Removed', 'success');
-    return res;
-  } else {
-    // Handle Errors
-    if (res.errors) return handleErrors(res.errors);
-  }
-}
-
-export async function changeStatusAds(action: ACTION): Promise<unknown> {
-  const { payload } = action;
-  const res: ReturnType<any> = await api(`${API_URL}change-status/${payload?.id}`, 'PUT', {
-    data: payload,
-  });
-  if (res.status) {
-    toastr('Ads Successfully Updated', 'success');
     return res;
   } else {
     // Handle Errors

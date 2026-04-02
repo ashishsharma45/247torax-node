@@ -1,7 +1,10 @@
 import axios from 'axios';
 import Cookies from 'js-cookie';
 
-import { logout, toastr } from '@/utils/helpers';
+import { logout } from '@/utils/helpers';
+
+import { toastr } from './sweetalert';
+
 // import { handleApiErrors } from './global';
 
 // declare module 'axios' {
@@ -94,8 +97,7 @@ export const api: API = async (url, method = 'GET', options = {}) => {
         if (e.response.status === 504) {
           toastr('API services are currently Offline', 'warning');
         }
-        if (e.response?.status === 401) {
-          console.log('401');
+        if (e.response?.data?.message === 'jwt expired') {
           logout();
         }
         if (e.response.status === 500) {

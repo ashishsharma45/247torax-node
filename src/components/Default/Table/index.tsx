@@ -1,11 +1,10 @@
-import React, { memo, useCallback, useEffect, useReducer, useState } from 'react';
-import { Button, Form, Table } from 'react-bootstrap';
+import React, { useCallback, useReducer, useEffect, memo, useState } from 'react';
+import { Table, Button, Form } from 'react-bootstrap';
 
-import { useLoading, useRequest } from '@/components/App';
-import { useContainerContext } from '@/Layout/Container/context';
+import { useRequest, useLoading, useApp } from '@/components/App';
 import { KEYPAIR } from '@/types/interfaces';
 
-import { initialState, reducer } from './reducer';
+import { reducer, initialState } from './reducer';
 
 const Pagination = React.lazy(() => import('./Components/Pagination'));
 interface column {
@@ -37,6 +36,7 @@ interface Props {
   pagination?: boolean;
   search?: boolean;
   stopApiCall?: boolean;
+  limit?: number;
   options?: {
     expandRow?: {
       renderer: () => JSX.Element;
@@ -57,9 +57,9 @@ interface RESPONSE_DATATABLE {
 }
 function Index(props: Props) {
   const { request, loading } = useRequest();
-  const { dispatch: globalDispatch } = useContainerContext();
+  const { dispatch: globalDispatch } = useApp();
   const { SimpleLoader } = useLoading();
-  const [state, dispatch] = useReducer(reducer, initialState);
+  const [state, dispatch] = useReducer(reducer, { ...initialState, limit: props?.limit || 5 });
   const { columns, data } = props;
 
   const [search, setSearch] = useState(false);
@@ -102,6 +102,7 @@ function Index(props: Props) {
       } as KEYPAIR;
       if (state.searchKeyword) {
         payload['keyword'] = state.searchKeyword;
+        payload['regex'] = state.searchRegex;
       }
       if (props?.api?.body) {
         payload['filter'] = props?.api?.body;
@@ -134,11 +135,23 @@ function Index(props: Props) {
 
   const searchDatatable = useCallback((event: React.ChangeEvent) => {
     const { value } = event.target as HTMLInputElement;
+    let searchFields = columns;
+    searchFields = searchFields
+      .map(col => {
+        if (col.dataField !== 'action' && !col.hidden && col.search !== false) {
+          const regex = {
+            [col.dataField]: { $regex: value, $options: 'sig' },
+          };
+          return regex;
+        }
+      })
+      .filter(col => col !== undefined) as unknown as column[];
     dispatch({
       type: 'SET_DATA',
       data: {
         ...state,
         searchKeyword: value,
+        searchRegex: (value ? searchFields : null) as any,
       },
     });
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -211,20 +224,20 @@ function Index(props: Props) {
       <div className="hdSearchOuter">
         <h3></h3>
         {(props?.search === undefined || props?.search) === true && (
-          <div className="serachBlock">
+          <div className="serachBlock d-flex">
+            <div className={search ? 'serachBox open' : 'serachBox'}>
+              <Form.Control type="text" onChange={searchDatatable} placeholder="Search" className="srchInput" />
+              {/* <button className="srchBtn" onClick={() => setSearch(!search)}>
+                Search
+              </button> */}
+            </div>
             {!search ? (
               <Button onClick={() => setSearch(!search)} className="srchIcon">
-                <img src="/assets/images/search-icon.svg" alt="search" />
+                <img loading="lazy" src="/assets/img/search-icon.svg" alt="search" />
               </Button>
             ) : (
               ''
             )}
-            <div className={search ? 'serachBox open' : 'serachBox'}>
-              <Form.Control type="text" onChange={searchDatatable} placeholder="Search" className="srchInput" />
-              <button className="srchBtn" onClick={() => setSearch(!search)}>
-                Search
-              </button>
-            </div>
           </div>
         )}
       </div>

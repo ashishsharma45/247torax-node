@@ -1,0 +1,21 @@
+User-agent: *
+Allow: /
+Disallow: /admin/*
+Disallow: /login/*
+Disallow: /ads/*
+Disallow: /register/*
+Disallow: /ads-post/*
+Disallow: /ads-post/free/*
+Disallow: /ads-post/login/*
+Disallow: /forgot-password/
+Disallow: /male-escorts/*
+Disallow: /V1/*
+Disallow: /massage/*
+Disallow: /dashboard/*
+Disallow: /assets/*
+Disallow: /search?city=/*
+Disallow: /ads-details/call-girl-sites/
+Disallow: /ads-details/top-rated-call-girl/
+
+Sitemap: https://247torax.com/sitemap.xml
+Sitemap: https://247torax.com/sitemap-index.xml
