@@ -1,0 +1,6654 @@
+[
+    {
+        "city": "visakhapatnam",
+        "area": "mvp-colony"
+    },
+    {
+        "city": "visakhapatnam",
+        "area": "gajuwaka"
+    },
+    {
+        "city": "visakhapatnam",
+        "area": "madhurawada"
+    },
+    {
+        "city": "visakhapatnam",
+        "area": "sujatha-nagar"
+    },
+    {
+        "city": "visakhapatnam",
+        "area": "maharani-peta"
+    },
+    {
+        "city": "guwahati",
+        "area": "dharapur"
+    },
+    {
+        "city": "guwahati",
+        "area": "paltan-bazar"
+    },
+    {
+        "city": "guwahati",
+        "area": "gs-road"
+    },
+    {
+        "city": "guwahati",
+        "area": "dispur"
+    },
+    {
+        "city": "patna",
+        "area": "kidwaipuri"
+    },
+    {
+        "city": "patna",
+        "area": "lodipur"
+    },
+    {
+        "city": "patna",
+        "area": "shastri-nagar"
+    },
+    {
+        "city": "patna",
+        "area": "kankarbagh"
+    },
+    {
+        "city": "raipur",
+        "area": "gudhiyari"
+    },
+    {
+        "city": "raipur",
+        "area": "moudhapara"
+    },
+    {
+        "city": "raipur",
+        "area": "vishal-nagar"
+    },
+    {
+        "city": "gurugram",
+        "area": "dlf-city"
+    },
+    {
+        "city": "gurugram",
+        "area": "sohna-road"
+    },
+    {
+        "city": "gurugram",
+        "area": "palam-vihar"
+    },
+    {
+        "city": "gurugram",
+        "area": "nirvana-country"
+    },
+    {
+        "city": "ambala",
+        "area": "sector-9"
+    },
+    {
+        "city": "ambala",
+        "area": "baldev-nagar"
+    },
+    {
+        "city": "ambala",
+        "area": "sector-10"
+    },
+    {
+        "city": "ambala",
+        "area": "sector-8"
+    },
+    {
+        "city": "ambala",
+        "area": "sector-34"
+    },
+    {
+        "city": "ambala",
+        "area": "jalbera-road"
+    },
+    {
+        "city": "panipat",
+        "area": "sector-18"
+    },
+    {
+        "city": "panipat",
+        "area": "huda"
+    },
+    {
+        "city": "panipat",
+        "area": "faridpur"
+    },
+    {
+        "city": "panipat",
+        "area": "model-town"
+    },
+    {
+        "city": "panipat",
+        "area": "sector-40"
+    },
+    {
+        "city": "panipat",
+        "area": "ashok-vihar-colony"
+    },
+    {
+        "city": "rohtak",
+        "area": "kirpal-nagar"
+    },
+    {
+        "city": "rohtak",
+        "area": "sunaria-chowk"
+    },
+    {
+        "city": "rohtak",
+        "area": "sampla"
+    },
+    {
+        "city": "rohtak",
+        "area": "jhajjar-road"
+    },
+    {
+        "city": "rohtak",
+        "area": "sector-34"
+    },
+    {
+        "city": "rohtak",
+        "area": "sector-4"
+    },
+    {
+        "city": "rohtak",
+        "area": "sonepat-road"
+    },
+    {
+        "city": "bhopal",
+        "area": "mp-nagar"
+    },
+    {
+        "city": "bhopal",
+        "area": "new-market"
+    },
+    {
+        "city": "bhopal",
+        "area": "arera-colony"
+    },
+    {
+        "city": "bhopal",
+        "area": "katara-hills"
+    },
+    {
+        "city": "bhopal",
+        "area": "kolar-road"
+    },
+    {
+        "city": "indore",
+        "area": "old-palasia"
+    },
+    {
+        "city": "indore",
+        "area": "vijay-nagar"
+    },
+    {
+        "city": "indore",
+        "area": "sudama-nagar"
+    },
+    {
+        "city": "indore",
+        "area": "bengali-square"
+    },
+    {
+        "city": "indore",
+        "area": "rajendra-nagar"
+    },
+    {
+        "city": "indore",
+        "area": "tukoganj"
+    },
+    {
+        "city": "mumbai",
+        "area": "bandra"
+    },
+    {
+        "city": "mumbai",
+        "area": "vile-parle"
+    },
+    {
+        "city": "mumbai",
+        "area": "andheri"
+    },
+    {
+        "city": "mumbai",
+        "area": "chembur"
+    },
+    {
+        "city": "mumbai",
+        "area": "goregaon"
+    },
+    {
+        "city": "mumbai",
+        "area": "juhu"
+    },
+    {
+        "city": "mumbai",
+        "area": "navi-mumbai"
+    },
+    {
+        "city": "mumbai",
+        "area": "ghatkopar"
+    },
+    {
+        "city": "mumbai",
+        "area": "bhiwandi"
+    },
+    {
+        "city": "mumbai",
+        "area": "nerul"
+    },
+    {
+        "city": "mumbai",
+        "area": "lower-parel"
+    },
+    {
+        "city": "mumbai",
+        "area": "worli"
+    },
+    {
+        "city": "mumbai",
+        "area": "borivali"
+    },
+    {
+        "city": "mumbai",
+        "area": "kurla"
+    },
+    {
+        "city": "mumbai",
+        "area": "wadala"
+    },
+    {
+        "city": "mumbai",
+        "area": "dadar"
+    },
+    {
+        "city": "mumbai",
+        "area": "mira-road"
+    },
+    {
+        "city": "mumbai",
+        "area": "panvel"
+    },
+    {
+        "city": "mumbai",
+        "area": "santacruz"
+    },
+    {
+        "city": "mumbai",
+        "area": "colaba"
+    },
+    {
+        "city": "mumbai",
+        "area": "powai"
+    },
+    {
+        "city": "mumbai",
+        "area": "malad"
+    },
+    {
+        "city": "mumbai",
+        "area": "jogeshwari"
+    },
+    {
+        "city": "mumbai",
+        "area": "dharavi"
+    },
+    {
+        "city": "mumbai",
+        "area": "sakinaka"
+    },
+    {
+        "city": "mumbai",
+        "area": "nariman-point"
+    },
+    {
+        "city": "mumbai",
+        "area": "grant-road"
+    },
+    {
+        "city": "mumbai",
+        "area": "churchgate"
+    },
+    {
+        "city": "mumbai",
+        "area": "marine-lines"
+    },
+    {
+        "city": "mumbai",
+        "area": "khar-road"
+    },
+    {
+        "city": "mumbai",
+        "area": "lokhandwala"
+    },
+    {
+        "city": "mumbai",
+        "area": "versova"
+    },
+    {
+        "city": "mumbai",
+        "area": "kandivali"
+    },
+    {
+        "city": "mumbai",
+        "area": "dahisar"
+    },
+    {
+        "city": "mumbai",
+        "area": "sion"
+    },
+    {
+        "city": "mumbai",
+        "area": "vasai"
+    },
+    {
+        "city": "mumbai",
+        "area": "thane"
+    },
+    {
+        "city": "mumbai",
+        "area": "vashi"
+    },
+    {
+        "city": "mumbai",
+        "area": "belapur"
+    },
+    {
+        "city": "mumbai",
+        "area": "mulund"
+    },
+    {
+        "city": "mumbai",
+        "area": "kharghar"
+    },
+    {
+        "city": "mumbai",
+        "area": "airoli"
+    },
+    {
+        "city": "mumbai",
+        "area": "naigaon"
+    },
+    {
+        "city": "mumbai",
+        "area": "nalasopara"
+    },
+    {
+        "city": "mumbai",
+        "area": "virar"
+    },
+    {
+        "city": "mumbai",
+        "area": "marol"
+    },
+    {
+        "city": "mumbai",
+        "area": "gorai"
+    },
+    {
+        "city": "mumbai",
+        "area": "mahim"
+    },
+    {
+        "city": "mumbai",
+        "area": "kalyan"
+    },
+    {
+        "city": "mumbai",
+        "area": "vikhroli"
+    },
+    {
+        "city": "mumbai",
+        "area": "bhandup"
+    },
+    {
+        "city": "mumbai",
+        "area": "dombivli"
+    },
+    {
+        "city": "mumbai",
+        "area": "mumbai-airport"
+    },
+    {
+        "city": "mumbai",
+        "area": "kalamboli"
+    },
+    {
+        "city": "mumbai",
+        "area": "kamothe"
+    },
+    {
+        "city": "mumbai",
+        "area": "bhayandar"
+    },
+    {
+        "city": "mumbai",
+        "area": "kopar-khairane"
+    },
+    {
+        "city": "mumbai",
+        "area": "dighe"
+    },
+    {
+        "city": "mumbai",
+        "area": "sanpada"
+    },
+    {
+        "city": "mumbai",
+        "area": "byculla"
+    },
+    {
+        "city": "mumbai",
+        "area": "kopargaon"
+    },
+    {
+        "city": "mumbai",
+        "area": "chinchpokli"
+    },
+    {
+        "city": "pune",
+        "area": "koregaon-park"
+    },
+    {
+        "city": "pune",
+        "area": "aundh"
+    },
+    {
+        "city": "pune",
+        "area": "kothrud"
+    },
+    {
+        "city": "pune",
+        "area": "viman-nagar"
+    },
+    {
+        "city": "pune",
+        "area": "kharadi"
+    },
+    {
+        "city": "pune",
+        "area": "hinjewadi"
+    },
+    {
+        "city": "pune",
+        "area": "hadapsar"
+    },
+    {
+        "city": "pune",
+        "area": "baner"
+    },
+    {
+        "city": "pune",
+        "area": "wakad"
+    },
+    {
+        "city": "pune",
+        "area": "pimpri-chinchwad"
+    },
+    {
+        "city": "pune",
+        "area": "wagholi"
+    },
+    {
+        "city": "pune",
+        "area": "deccan"
+    },
+    {
+        "city": "pune",
+        "area": "vishrantwadi"
+    },
+    {
+        "city": "pune",
+        "area": "magarpatta"
+    },
+    {
+        "city": "pune",
+        "area": "lonavala"
+    },
+    {
+        "city": "pune",
+        "area": "shivajinagar"
+    },
+    {
+        "city": "pune",
+        "area": "khopoli"
+    },
+    {
+        "city": "pune",
+        "area": "kalyani-nagar"
+    },
+    {
+        "city": "pune",
+        "area": "dhole-patil-road"
+    },
+    {
+        "city": "pune",
+        "area": "chakan"
+    },
+    {
+        "city": "pune",
+        "area": "bhosari"
+    },
+    {
+        "city": "pune",
+        "area": "akurdi"
+    },
+    {
+        "city": "pune",
+        "area": "yerwada"
+    },
+    {
+        "city": "nagpur",
+        "area": "manish-nagar"
+    },
+    {
+        "city": "nagpur",
+        "area": "dighori"
+    },
+    {
+        "city": "nagpur",
+        "area": "dhantoli"
+    },
+    {
+        "city": "nagpur",
+        "area": "shambhu-nagar"
+    },
+    {
+        "city": "nagpur",
+        "area": "sitabuldi"
+    },
+    {
+        "city": "nashik",
+        "area": "nashik-road"
+    },
+    {
+        "city": "nashik",
+        "area": "college-road"
+    },
+    {
+        "city": "nashik",
+        "area": "canada-corner"
+    },
+    {
+        "city": "nashik",
+        "area": "panchavati"
+    },
+    {
+        "city": "amritsar",
+        "area": "putligarh"
+    },
+    {
+        "city": "amritsar",
+        "area": "mirankot-road"
+    },
+    {
+        "city": "amritsar",
+        "area": "chheharat"
+    },
+    {
+        "city": "amritsar",
+        "area": "bhawani-nagar"
+    },
+    {
+        "city": "amritsar",
+        "area": "amritsar-cantt"
+    },
+    {
+        "city": "amritsar",
+        "area": "kartar-nagar"
+    },
+    {
+        "city": "ludhiana",
+        "area": "model-town"
+    },
+    {
+        "city": "ludhiana",
+        "area": "civil-lines"
+    },
+    {
+        "city": "jalandhar",
+        "area": "model-town"
+    },
+    {
+        "city": "jalandhar",
+        "area": "basti-nau"
+    },
+    {
+        "city": "jalandhar",
+        "area": "golden-avenue"
+    },
+    {
+        "city": "jalandhar",
+        "area": "urban-estate"
+    },
+    {
+        "city": "patiala",
+        "area": "charan-bagh"
+    },
+    {
+        "city": "patiala",
+        "area": "ghuman-nagar"
+    },
+    {
+        "city": "patiala",
+        "area": "tripuri"
+    },
+    {
+        "city": "bathinda",
+        "area": "goniana"
+    },
+    {
+        "city": "bathinda",
+        "area": "multania-road"
+    },
+    {
+        "city": "bathinda",
+        "area": "ganpati-enclave"
+    },
+    {
+        "city": "bathinda",
+        "area": "model-town"
+    },
+    {
+        "city": "mohali",
+        "area": "kharar"
+    },
+    {
+        "city": "mohali",
+        "area": "sas-nagar"
+    },
+    {
+        "city": "mohali",
+        "area": "banur"
+    },
+    {
+        "city": "mohali",
+        "area": "sector-88"
+    },
+    {
+        "city": "jaipur",
+        "area": "bani-park"
+    },
+    {
+        "city": "jaipur",
+        "area": "pratap-nagar"
+    },
+    {
+        "city": "jaipur",
+        "area": "vidhyadhar-nagar"
+    },
+    {
+        "city": "jaipur",
+        "area": "civil-lines"
+    },
+    {
+        "city": "jaipur",
+        "area": "malviya-nagar"
+    },
+    {
+        "city": "jaipur",
+        "area": "mansarovar"
+    },
+    {
+        "city": "jaipur",
+        "area": "sindhi-camp"
+    },
+    {
+        "city": "jaipur",
+        "area": "jagatpura"
+    },
+    {
+        "city": "jaipur",
+        "area": "durgapura"
+    },
+    {
+        "city": "jaipur",
+        "area": "gopalpura"
+    },
+    {
+        "city": "jaipur",
+        "area": "ambabari"
+    },
+    {
+        "city": "jaipur",
+        "area": "gangori-bazar"
+    },
+    {
+        "city": "jaipur",
+        "area": "barkat-nagar"
+    },
+    {
+        "city": "jaipur",
+        "area": "vaishali-nagar"
+    },
+    {
+        "city": "jaipur",
+        "area": "sanganer"
+    },
+    {
+        "city": "jaipur",
+        "area": "jawahar-nagar"
+    },
+    {
+        "city": "jaipur",
+        "area": "chandpole"
+    },
+    {
+        "city": "jaipur",
+        "area": "raja-park"
+    },
+    {
+        "city": "jodhpur",
+        "area": "banar-road"
+    },
+    {
+        "city": "jodhpur",
+        "area": "gayatri-nagar"
+    },
+    {
+        "city": "jodhpur",
+        "area": "cantt-area"
+    },
+    {
+        "city": "kota",
+        "area": "dadabari"
+    },
+    {
+        "city": "kota",
+        "area": "vigyan-nagar"
+    },
+    {
+        "city": "kota",
+        "area": "talwandi"
+    },
+    {
+        "city": "kota",
+        "area": "gumanpura"
+    },
+    {
+        "city": "ajmer",
+        "area": "ishali-nagar"
+    },
+    {
+        "city": "ajmer",
+        "area": "panchsheel-nagar"
+    },
+    {
+        "city": "ajmer",
+        "area": "kotra"
+    },
+    {
+        "city": "lucknow",
+        "area": "aliganj"
+    },
+    {
+        "city": "lucknow",
+        "area": "gomti-nagar"
+    },
+    {
+        "city": "lucknow",
+        "area": "alambagh"
+    },
+    {
+        "city": "lucknow",
+        "area": "indira-nagar"
+    },
+    {
+        "city": "lucknow",
+        "area": "hazratganj"
+    },
+    {
+        "city": "lucknow",
+        "area": "ashiyana"
+    },
+    {
+        "city": "kanpur",
+        "area": "keshavpuram"
+    },
+    {
+        "city": "kanpur",
+        "area": "tilak-nagar"
+    },
+    {
+        "city": "kanpur",
+        "area": "swaroop-nagar"
+    },
+    {
+        "city": "kanpur",
+        "area": "naubasta"
+    },
+    {
+        "city": "kanpur",
+        "area": "kidwai-nagar"
+    },
+    {
+        "city": "agra",
+        "area": "awas-vikas-colony"
+    },
+    {
+        "city": "agra",
+        "area": "taj-nagri"
+    },
+    {
+        "city": "agra",
+        "area": "shastri-puram"
+    },
+    {
+        "city": "agra",
+        "area": "fatehabad-road"
+    },
+    {
+        "city": "agra",
+        "area": "kamla-nagar"
+    },
+    {
+        "city": "varanasi",
+        "area": "shivpur"
+    },
+    {
+        "city": "varanasi",
+        "area": "sarnath"
+    },
+    {
+        "city": "varanasi",
+        "area": "ramnagar"
+    },
+    {
+        "city": "allahabad",
+        "area": "jhusi"
+    },
+    {
+        "city": "allahabad",
+        "area": "naini"
+    },
+    {
+        "city": "allahabad",
+        "area": "jhalwa"
+    },
+    {
+        "city": "ghaziabad",
+        "area": "chander-nagar"
+    },
+    {
+        "city": "ghaziabad",
+        "area": "indirapuram"
+    },
+    {
+        "city": "ghaziabad",
+        "area": "vasundhara"
+    },
+    {
+        "city": "ghaziabad",
+        "area": "lal-kuan"
+    },
+    {
+        "city": "ghaziabad",
+        "area": "vaishali"
+    },
+    {
+        "city": "ghaziabad",
+        "area": "raj-nagar-extension"
+    },
+    {
+        "city": "bareilly",
+        "area": "dohra-road"
+    },
+    {
+        "city": "bareilly",
+        "area": "rampur-garden"
+    },
+    {
+        "city": "bareilly",
+        "area": "izatnagar"
+    },
+    {
+        "city": "bareilly",
+        "area": "bhartaul"
+    },
+    {
+        "city": "bareilly",
+        "area": "siddharth-nagar"
+    },
+    {
+        "city": "bareilly",
+        "area": "kareli"
+    },
+    {
+        "city": "bangalore",
+        "area": "bommanahalli"
+    },
+    {
+        "city": "bangalore",
+        "area": "indiranagar"
+    },
+    {
+        "city": "bangalore",
+        "area": "mg-road"
+    },
+    {
+        "city": "bangalore",
+        "area": "adugodi"
+    },
+    {
+        "city": "bangalore",
+        "area": "banashankari"
+    },
+    {
+        "city": "bangalore",
+        "area": "brookefield"
+    },
+    {
+        "city": "bangalore",
+        "area": "btm-layout"
+    },
+    {
+        "city": "bangalore",
+        "area": "domlur"
+    },
+    {
+        "city": "bangalore",
+        "area": "electronic-city"
+    },
+    {
+        "city": "bangalore",
+        "area": "hebbal"
+    },
+    {
+        "city": "bangalore",
+        "area": "hsr-layout"
+    },
+    {
+        "city": "bangalore",
+        "area": "jayanagar"
+    },
+    {
+        "city": "bangalore",
+        "area": "jp-nagar"
+    },
+    {
+        "city": "bangalore",
+        "area": "koramangala"
+    },
+    {
+        "city": "bangalore",
+        "area": "kr-puram"
+    },
+    {
+        "city": "bangalore",
+        "area": "madiwala"
+    },
+    {
+        "city": "bangalore",
+        "area": "majestic"
+    },
+    {
+        "city": "bangalore",
+        "area": "marathahalli"
+    },
+    {
+        "city": "bangalore",
+        "area": "richmond-road"
+    },
+    {
+        "city": "bangalore",
+        "area": "rt-nagar"
+    },
+    {
+        "city": "bangalore",
+        "area": "ub-city"
+    },
+    {
+        "city": "bangalore",
+        "area": "vijayanagar"
+    },
+    {
+        "city": "bangalore",
+        "area": "whitefield"
+    },
+    {
+        "city": "bangalore",
+        "area": "yelahanka"
+    },
+    {
+        "city": "bangalore",
+        "area": "yeshwanthpur"
+    },
+    {
+        "city": "bangalore",
+        "area": "silk-board"
+    },
+    {
+        "city": "bangalore",
+        "area": "banaswadi"
+    },
+    {
+        "city": "bangalore",
+        "area": "bellandur"
+    },
+    {
+        "city": "bangalore",
+        "area": "malleswaram"
+    },
+    {
+        "city": "bangalore",
+        "area": "rr-nagar"
+    },
+    {
+        "city": "bangalore",
+        "area": "kammanahalli"
+    },
+    {
+        "city": "bangalore",
+        "area": "rajajinagar"
+    },
+    {
+        "city": "bangalore",
+        "area": "basavanagudi"
+    },
+    {
+        "city": "bangalore",
+        "area": "brigade-road"
+    },
+    {
+        "city": "bangalore",
+        "area": "cooke-town"
+    },
+    {
+        "city": "bangalore",
+        "area": "cunningham-road"
+    },
+    {
+        "city": "bangalore",
+        "area": "dasarahalli"
+    },
+    {
+        "city": "bangalore",
+        "area": "devanahalli"
+    },
+    {
+        "city": "bangalore",
+        "area": "frazer-town"
+    },
+    {
+        "city": "bangalore",
+        "area": "hbr-layout"
+    },
+    {
+        "city": "bangalore",
+        "area": "hmt-layout"
+    },
+    {
+        "city": "bangalore",
+        "area": "itpl"
+    },
+    {
+        "city": "bangalore",
+        "area": "jalahalli"
+    },
+    {
+        "city": "bangalore",
+        "area": "jigani"
+    },
+    {
+        "city": "bangalore",
+        "area": "kanakapura-road"
+    },
+    {
+        "city": "bangalore",
+        "area": "kengeri"
+    },
+    {
+        "city": "bangalore",
+        "area": "mahadevapura"
+    },
+    {
+        "city": "bangalore",
+        "area": "nagavara"
+    },
+    {
+        "city": "bangalore",
+        "area": "old-airport-road"
+    },
+    {
+        "city": "bangalore",
+        "area": "ramamurthy-nagar"
+    },
+    {
+        "city": "bangalore",
+        "area": "sadashiva-nagar"
+    },
+    {
+        "city": "bangalore",
+        "area": "sanjay-nagar"
+    },
+    {
+        "city": "bangalore",
+        "area": "sarjapur-road"
+    },
+    {
+        "city": "bangalore",
+        "area": "halasuru"
+    },
+    {
+        "city": "bangalore",
+        "area": "vasanth-nagar"
+    },
+    {
+        "city": "bangalore",
+        "area": "hongasandra"
+    },
+    {
+        "city": "delhi",
+        "area": "aerocity"
+    },
+    {
+        "city": "delhi",
+        "area": "karol-bagh"
+    },
+    {
+        "city": "delhi",
+        "area": "saket"
+    },
+    {
+        "city": "delhi",
+        "area": "mahipalpur"
+    },
+    {
+        "city": "delhi",
+        "area": "malviya-nagar"
+    },
+    {
+        "city": "delhi",
+        "area": "chanakyapuri"
+    },
+    {
+        "city": "delhi",
+        "area": "shahdara"
+    },
+    {
+        "city": "delhi",
+        "area": "faridabad"
+    },
+    {
+        "city": "delhi",
+        "area": "rohini"
+    },
+    {
+        "city": "delhi",
+        "area": "kalkaji"
+    },
+    {
+        "city": "delhi",
+        "area": "laxmi-nagar"
+    },
+    {
+        "city": "delhi",
+        "area": "katwaria-sarai"
+    },
+    {
+        "city": "delhi",
+        "area": "chattarpur"
+    },
+    {
+        "city": "delhi",
+        "area": "majnu-ka-tilla"
+    },
+    {
+        "city": "delhi",
+        "area": "hauz-khas"
+    },
+    {
+        "city": "delhi",
+        "area": "vasant-kunj"
+    },
+    {
+        "city": "delhi",
+        "area": "paharganj"
+    },
+    {
+        "city": "delhi",
+        "area": "munirka"
+    },
+    {
+        "city": "delhi",
+        "area": "dwarka"
+    },
+    {
+        "city": "delhi",
+        "area": "vasant-vihar"
+    },
+    {
+        "city": "delhi",
+        "area": "daryaganj"
+    },
+    {
+        "city": "delhi",
+        "area": "faridabad"
+    },
+    {
+        "city": "delhi",
+        "area": "pitampura"
+    },
+    {
+        "city": "delhi",
+        "area": "lajpat-nagar"
+    },
+    {
+        "city": "delhi",
+        "area": "greater-kailash"
+    },
+    {
+        "city": "delhi",
+        "area": "rajouri-garden"
+    },
+    {
+        "city": "delhi",
+        "area": "uttam-nagar"
+    },
+    {
+        "city": "delhi",
+        "area": "patel-nagar"
+    },
+    {
+        "city": "delhi",
+        "area": "kashmiri-gate"
+    },
+    {
+        "city": "delhi",
+        "area": "janakpuri"
+    },
+    {
+        "city": "delhi",
+        "area": "moti-bagh"
+    },
+    {
+        "city": "delhi",
+        "area": "ansari-nagar"
+    },
+    {
+        "city": "delhi",
+        "area": "aradhna-enclave"
+    },
+    {
+        "city": "delhi",
+        "area": "govindpuri"
+    },
+    {
+        "city": "delhi",
+        "area": "okhla"
+    },
+    {
+        "city": "delhi",
+        "area": "badarpur"
+    },
+    {
+        "city": "delhi",
+        "area": "nehru-place"
+    },
+    {
+        "city": "delhi",
+        "area": "jasola"
+    },
+    {
+        "city": "delhi",
+        "area": "tilak-nagar"
+    },
+    {
+        "city": "delhi",
+        "area": "delhi-airport"
+    },
+    {
+        "city": "delhi",
+        "area": "nizamuddin"
+    },
+    {
+        "city": "delhi",
+        "area": "anand-vihar"
+    },
+    {
+        "city": "delhi",
+        "area": "adarsh-nagar"
+    },
+    {
+        "city": "delhi",
+        "area": "ashok-vihar"
+    },
+    {
+        "city": "delhi",
+        "area": "shalimar-bagh"
+    },
+    {
+        "city": "delhi",
+        "area": "kotwali"
+    },
+    {
+        "city": "delhi",
+        "area": "mori-gate"
+    },
+    {
+        "city": "delhi",
+        "area": "mayur-vihar"
+    },
+    {
+        "city": "delhi",
+        "area": "netaji-nagar"
+    },
+    {
+        "city": "hyderabad",
+        "area": "amberpet"
+    },
+    {
+        "city": "hyderabad",
+        "area": "kukatpally"
+    },
+    {
+        "city": "hyderabad",
+        "area": "banjara-hills"
+    },
+    {
+        "city": "hyderabad",
+        "area": "gachibowli"
+    },
+    {
+        "city": "hyderabad",
+        "area": "hitec-city"
+    },
+    {
+        "city": "hyderabad",
+        "area": "jubilee-hills"
+    },
+    {
+        "city": "hyderabad",
+        "area": "madhapur"
+    },
+    {
+        "city": "hyderabad",
+        "area": "nallagandla"
+    },
+    {
+        "city": "hyderabad",
+        "area": "kondapur"
+    },
+    {
+        "city": "hyderabad",
+        "area": "somajiguda"
+    },
+    {
+        "city": "hyderabad",
+        "area": "manikonda"
+    },
+    {
+        "city": "hyderabad",
+        "area": "moosapet"
+    },
+    {
+        "city": "hyderabad",
+        "area": "begumpet"
+    },
+    {
+        "city": "hyderabad",
+        "area": "secunderabad"
+    },
+    {
+        "city": "kolkata",
+        "area": "ballygunge"
+    },
+    {
+        "city": "kolkata",
+        "area": "behala"
+    },
+    {
+        "city": "kolkata",
+        "area": "dum-dum"
+    },
+    {
+        "city": "kolkata",
+        "area": "new-town"
+    },
+    {
+        "city": "kolkata",
+        "area": "bidhannagar"
+    },
+    {
+        "city": "kolkata",
+        "area": "gariahat"
+    },
+    {
+        "city": "kolkata",
+        "area": "howrah"
+    },
+    {
+        "city": "kolkata",
+        "area": "jadavpur"
+    },
+    {
+        "city": "kolkata",
+        "area": "park-street"
+    },
+    {
+        "city": "kolkata",
+        "area": "park-circus"
+    },
+    {
+        "city": "kolkata",
+        "area": "rajarhat"
+    },
+    {
+        "city": "kolkata",
+        "area": "sonarpur"
+    },
+    {
+        "city": "kolkata",
+        "area": "sealdah"
+    },
+    {
+        "city": "kolkata",
+        "area": "bara-bazar"
+    },
+    {
+        "city": "kolkata",
+        "area": "durgapur"
+    },
+    {
+        "city": "chennai",
+        "area": "adyar"
+    },
+    {
+        "city": "chennai",
+        "area": "ambattur"
+    },
+    {
+        "city": "chennai",
+        "area": "anna-nagar"
+    },
+    {
+        "city": "chennai",
+        "area": "egmore"
+    },
+    {
+        "city": "chennai",
+        "area": "guindy"
+    },
+    {
+        "city": "chennai",
+        "area": "kilpaukkam"
+    },
+    {
+        "city": "chennai",
+        "area": "nungambakkam"
+    },
+    {
+        "city": "chennai",
+        "area": "t-nagar"
+    },
+    {
+        "city": "chennai",
+        "area": "marina-beach"
+    },
+    {
+        "city": "chennai",
+        "area": "besant-nagar"
+    },
+    {
+        "city": "chennai",
+        "area": "mambakkam"
+    },
+    {
+        "city": "chennai",
+        "area": "valarpuram"
+    },
+    {
+        "city": "chennai",
+        "area": "vellore"
+    },
+    {
+        "city": "chennai",
+        "area": "alwarpet"
+    },
+    {
+        "city": "chennai",
+        "area": "saidapet"
+    },
+    {
+        "city": "chennai",
+        "area": "pudupet"
+    },
+    {
+        "city": "chennai",
+        "area": "teynampet"
+    },
+    {
+        "city": "chennai",
+        "area": "poes-garden"
+    },
+    {
+        "city": "chennai",
+        "area": "omr-road"
+    },
+    {
+        "city": "chennai",
+        "area": "koyambedu"
+    },
+    {
+        "city": "chennai",
+        "area": "mylapore"
+    },
+    {
+        "city": "chennai",
+        "area": "velachery"
+    },
+    {
+        "city": "chennai",
+        "area": "taramani"
+    },
+    {
+        "city": "goa",
+        "area": "candolim"
+    },
+    {
+        "city": "goa",
+        "area": "panaji"
+    },
+    {
+        "city": "goa",
+        "area": "canacona"
+    },
+    {
+        "city": "goa",
+        "area": "colva-beach"
+    },
+    {
+        "city": "goa",
+        "area": "calangute"
+    },
+    {
+        "city": "goa",
+        "area": "baga-beach"
+    },
+    {
+        "city": "goa",
+        "area": "north-goa"
+    },
+    {
+        "city": "goa",
+        "area": "vagator"
+    },
+    {
+        "city": "goa",
+        "area": "margao"
+    },
+    {
+        "city": "zirakpur",
+        "area": "dhakoli"
+    },
+    {
+        "city": "zirakpur",
+        "area": "vip-road"
+    },
+    {
+        "city": "zirakpur",
+        "area": "ghazipur"
+    },
+    {
+        "city": "zirakpur",
+        "area": "kishanpura"
+    },
+    {
+        "city": "zirakpur",
+        "area": "lohgarh"
+    },
+    {
+        "city": "zirakpur",
+        "area": "preet-colony"
+    },
+    {
+        "city": "ahmedabad",
+        "area": "ambawadi"
+    },
+    {
+        "city": "ahmedabad",
+        "area": "vastrapur"
+    },
+    {
+        "city": "ahmedabad",
+        "area": "amraiwadi"
+    },
+    {
+        "city": "ahmedabad",
+        "area": "chandkheda"
+    },
+    {
+        "city": "ahmedabad",
+        "area": "navrangpura"
+    },
+    {
+        "city": "surat",
+        "area": "vesu"
+    },
+    {
+        "city": "surat",
+        "area": "varachha"
+    },
+    {
+        "city": "surat",
+        "area": "parle-point"
+    },
+    {
+        "city": "surat",
+        "area": "athwa"
+    },
+    {
+        "city": "surat",
+        "area": "kadodara"
+    },
+    {
+        "city": "surat",
+        "area": "piplod"
+    },
+    {
+        "city": "rajkot",
+        "area": "madhapar"
+    },
+    {
+        "city": "rajkot",
+        "area": "nana-mava"
+    },
+    {
+        "city": "rajkot",
+        "area": "kalawad-road"
+    },
+    {
+        "city": "rajkot",
+        "area": "bhakti-nagar"
+    },
+    {
+        "city": "rajkot",
+        "area": "karanpara"
+    },
+    {
+        "city": "bhubaneswar",
+        "area": "chandrasekharpur"
+    },
+    {
+        "city": "bhubaneswar",
+        "area": "patia"
+    },
+    {
+        "city": "bhubaneswar",
+        "area": "nayapalli"
+    },
+    {
+        "city": "bhubaneswar",
+        "area": "saheed-nagar"
+    },
+    {
+        "city": "dehradun",
+        "area": "dalanwala"
+    },
+    {
+        "city": "dehradun",
+        "area": "rajpur-road"
+    },
+    {
+        "city": "dehradun",
+        "area": "clement-town"
+    },
+    {
+        "city": "dehradun",
+        "area": "prem-nagar"
+    },
+    {
+        "city": "cuttack",
+        "area": "trisulia"
+    },
+    {
+        "city": "cuttack",
+        "area": "angul"
+    },
+    {
+        "city": "cuttack",
+        "area": "balangir"
+    },
+    {
+        "city": "cuttack",
+        "area": "bargarh"
+    },
+    {
+        "city": "cuttack",
+        "area": "balasore"
+    },
+    {
+        "city": "kochi",
+        "area": "kakkanad"
+    },
+    {
+        "city": "kochi",
+        "area": "ernakulam"
+    },
+    {
+        "city": "kochi",
+        "area": "edappally"
+    },
+    {
+        "city": "kochi",
+        "area": "tripunithura"
+    },
+    {
+        "city": "noida",
+        "area": "sector-52"
+    },
+    {
+        "city": "noida",
+        "area": "sector-15"
+    },
+    {
+        "city": "noida",
+        "area": "atta-market"
+    },
+    {
+        "city": "noida",
+        "area": "golf-course"
+    },
+    {
+        "city": "noida",
+        "area": "shatabdi-nagar"
+    },
+    {
+        "city": "ranchi",
+        "area": "morabadi"
+    },
+    {
+        "city": "ranchi",
+        "area": "kanke"
+    },
+    {
+        "city": "ranchi",
+        "area": "ashok-nagar"
+    },
+    {
+        "city": "ranchi",
+        "area": "lalpur-chowk"
+    },
+    {
+        "city": "ranchi",
+        "area": "resaldar-nagar"
+    },
+    {
+        "city": "ranchi",
+        "area": "station-road"
+    },
+    {
+        "city": "udaipur",
+        "area": "shobhagpura"
+    },
+    {
+        "city": "udaipur",
+        "area": "panchwati"
+    },
+    {
+        "city": "udaipur",
+        "area": "ambamata"
+    },
+    {
+        "city": "mangalore",
+        "area": "kadri"
+    },
+    {
+        "city": "mangalore",
+        "area": "bejai"
+    },
+    {
+        "city": "mangalore",
+        "area": "surathkal"
+    },
+    {
+        "city": "mangalore",
+        "area": "urwa"
+    },
+    {
+        "city": "mangalore",
+        "area": "moodabidri"
+    },
+    {
+        "city": "mangalore",
+        "area": "derebail"
+    },
+    {
+        "city": "mysore",
+        "area": "bannimantap"
+    },
+    {
+        "city": "mysore",
+        "area": "agrahara"
+    },
+    {
+        "city": "mysore",
+        "area": "bogadi"
+    },
+    {
+        "city": "mysore",
+        "area": "gokulam"
+    },
+    {
+        "city": "mysore",
+        "area": "kesare"
+    },
+    {
+        "city": "chandigarh",
+        "area": "sector-17"
+    },
+    {
+        "city": "chandigarh",
+        "area": "sector-35"
+    },
+    {
+        "city": "chandigarh",
+        "area": "sector-24"
+    },
+    {
+        "city": "chandigarh",
+        "area": "attawa"
+    },
+    {
+        "city": "chandigarh",
+        "area": "khajheri"
+    },
+    {
+        "city": "chandigarh",
+        "area": "sector-45"
+    },
+    {
+        "city": "chandigarh",
+        "area": "sector-42"
+    },
+    {
+        "city": "manali",
+        "area": "aleo"
+    },
+    {
+        "city": "manali",
+        "area": "old-manali"
+    },
+    {
+        "city": "meerut",
+        "area": "ganga-nagar"
+    },
+    {
+        "city": "meerut",
+        "area": "ansal"
+    },
+    {
+        "city": "meerut",
+        "area": "shastri-nagar"
+    },
+    {
+        "city": "meerut",
+        "area": "jagrati-vihar"
+    },
+    {
+        "city": "meerut",
+        "area": "begambagh"
+    },
+    {
+        "city": "meerut",
+        "area": "modipuram"
+    },
+    {
+        "city": "aligarh",
+        "area": "tappal"
+    },
+    {
+        "city": "aligarh",
+        "area": "ramghat-road"
+    },
+    {
+        "city": "aligarh",
+        "area": "jamalpur"
+    },
+    {
+        "city": "aligarh",
+        "area": "masoodabad"
+    },
+    {
+        "city": "aligarh",
+        "area": "tala-nagri"
+    },
+    {
+        "city": "jhansi",
+        "area": "sipri-bazar"
+    },
+    {
+        "city": "jhansi",
+        "area": "nandanpura"
+    },
+    {
+        "city": "jhansi",
+        "area": "hansari"
+    },
+    {
+        "city": "haridwar",
+        "area": "shivalik-nagar"
+    },
+    {
+        "city": "haridwar",
+        "area": "jwalapur"
+    },
+    {
+        "city": "haridwar",
+        "area": "suman-nagar"
+    },
+    {
+        "city": "haridwar",
+        "area": "roshanabad"
+    },
+    {
+        "city": "mussoorie",
+        "area": "mall-road"
+    },
+    {
+        "city": "mussoorie",
+        "area": "luxmanpuri"
+    },
+    {
+        "city": "vijayawada",
+        "area": "jayalaxmi-nagar"
+    },
+    {
+        "city": "vijayawada",
+        "area": "kanuru"
+    },
+    {
+        "city": "nainital",
+        "area": "tallital"
+    },
+    {
+        "city": "vadodara",
+        "area": "navin-new-sama"
+    },
+    {
+        "city": "vadodara",
+        "area": "gorwa"
+    },
+    {
+        "city": "faridabad",
+        "area": "ashoka-enclave"
+    },
+    {
+        "city": "faridabad",
+        "area": "surajkund"
+    },
+    {
+        "city": "gwalior",
+        "area": "vinay-nagar"
+    },
+    {
+        "city": "gwalior",
+        "area": "dongarpur"
+    },
+    {
+        "city": "gwalior",
+        "area": "laxmi-ganj"
+    },
+    {
+        "city": "gwalior",
+        "area": "sirol-road"
+    },
+    {
+        "city": "gwalior",
+        "area": "tansen-nagar"
+    },
+    {
+        "city": "gwalior",
+        "area": "shankarpur"
+    },
+    {
+        "city": "gwalior",
+        "area": "maharajpur"
+    },
+    {
+        "city": "shimla",
+        "area": "tutikandi"
+    },
+    {
+        "city": "mathura",
+        "area": "mahavan"
+    },
+    {
+        "city": "jamshedpur",
+        "area": "sonari"
+    },
+    {
+        "city": "jamshedpur",
+        "area": "azad-nagar"
+    },
+    {
+        "city": "jamshedpur",
+        "area": "bistupur"
+    },
+    {
+        "city": "jamshedpur",
+        "area": "bagbera-colony"
+    },
+    {
+        "city": "aurangabad",
+        "area": "cidco"
+    },
+    {
+        "city": "aurangabad",
+        "area": "garkheda"
+    },
+    {
+        "city": "aurangabad",
+        "area": "seven-hills"
+    },
+    {
+        "city": "aurangabad",
+        "area": "chikalthana"
+    },
+    {
+        "city": "bikaner",
+        "area": "gangashahar"
+    },
+    {
+        "city": "bikaner",
+        "area": "koda-colony"
+    },
+    {
+        "city": "bikaner",
+        "area": "udasar"
+    },
+    {
+        "city": "jabalpur",
+        "area": "gwarighat"
+    },
+    {
+        "city": "jabalpur",
+        "area": "katangi-road"
+    },
+    {
+        "city": "jabalpur",
+        "area": "wright-town"
+    },
+    {
+        "city": "jabalpur",
+        "area": "karmeta"
+    },
+    {
+        "city": "thane",
+        "area": "jambli-naka"
+    },
+    {
+        "city": "thane",
+        "area": "talav-pali"
+    },
+    {
+        "city": "thane",
+        "area": "majiwada"
+    },
+    {
+        "city": "thane",
+        "area": "mumbra"
+    },
+    {
+        "city": "rishikesh",
+        "area": "idpl-colony"
+    },
+    {
+        "city": "rishikesh",
+        "area": "gumaniwala"
+    },
+    {
+        "city": "rishikesh",
+        "area": "shyampur"
+    },
+    {
+        "city": "satara",
+        "area": "powai-naka"
+    },
+    {
+        "city": "satara",
+        "area": "guruwar-peth"
+    },
+    {
+        "city": "itanagar",
+        "area": "doni-colony"
+    },
+    {
+        "city": "itanagar",
+        "area": "b-sector"
+    },
+    {
+        "city": "itanagar",
+        "area": "c-sector"
+    },
+    {
+        "city": "buxar",
+        "area": "virat-nagar"
+    },
+    {
+        "city": "buxar",
+        "area": "chini-mill"
+    },
+    {
+        "city": "buxar",
+        "area": "babanagar"
+    },
+    {
+        "city": "gaya",
+        "area": "a-p-colony"
+    },
+    {
+        "city": "gaya",
+        "area": "kareem-ganj"
+    },
+    {
+        "city": "gaya",
+        "area": "gol-bagicha"
+    },
+    {
+        "city": "muzaffarpur",
+        "area": "brahmpura"
+    },
+    {
+        "city": "muzaffarpur",
+        "area": "sherpur"
+    },
+    {
+        "city": "gorakhpur",
+        "area": "nanda-nagar"
+    },
+    {
+        "city": "gorakhpur",
+        "area": "ghosipurwa"
+    },
+    {
+        "city": "gorakhpur",
+        "area": "mohanlalpur"
+    },
+    {
+        "city": "mehsana",
+        "area": "dediyasan-part"
+    },
+    {
+        "city": "mehsana",
+        "area": "radhanpur-road"
+    },
+    {
+        "city": "bhiwani",
+        "area": "m-c-colony"
+    },
+    {
+        "city": "bhiwani",
+        "area": "bhagganpuri"
+    },
+    {
+        "city": "bhiwani",
+        "area": "surya-nagar"
+    },
+    {
+        "city": "bhiwani",
+        "area": "birla-colony"
+    },
+    {
+        "city": "karnal",
+        "area": "sadar-bazar"
+    },
+    {
+        "city": "karnal",
+        "area": "sector-7"
+    },
+    {
+        "city": "karnal",
+        "area": "sector-14"
+    },
+    {
+        "city": "rewari",
+        "area": "shiv-chowk"
+    },
+    {
+        "city": "rewari",
+        "area": "krishna-nagar"
+    },
+    {
+        "city": "manipur",
+        "area": "imphal"
+    },
+    {
+        "city": "manipur",
+        "area": "jiribam"
+    },
+    {
+        "city": "manipur",
+        "area": "chandel"
+    },
+    {
+        "city": "manipur",
+        "area": "kakching"
+    },
+    {
+        "city": "manipur",
+        "area": "tamenglong"
+    },
+    {
+        "city": "manipur",
+        "area": "tennaopual"
+    },
+    {
+        "city": "manipur",
+        "area": "kamjong"
+    },
+    {
+        "city": "shillong",
+        "area": "shillong-cantt"
+    },
+    {
+        "city": "mizoram",
+        "area": "aizawl"
+    },
+    {
+        "city": "mizoram",
+        "area": "lunglei"
+    },
+    {
+        "city": "mizoram",
+        "area": "kolasib"
+    },
+    {
+        "city": "mizoram",
+        "area": "mamit"
+    },
+    {
+        "city": "mizoram",
+        "area": "serchhip"
+    },
+    {
+        "city": "mizoram",
+        "area": "champhai"
+    },
+    {
+        "city": "balangir",
+        "area": "balangir"
+    },
+    {
+        "city": "baripada",
+        "area": "baripada"
+    },
+    {
+        "city": "sambalpur",
+        "area": "sambalpur"
+    },
+    {
+        "city": "puri",
+        "area": "puri"
+    },
+    {
+        "city": "pondicherry",
+        "area": "karaikal"
+    },
+    {
+        "city": "pondicherry",
+        "area": "mahe"
+    },
+    {
+        "city": "pondicherry",
+        "area": "yanam"
+    },
+    {
+        "city": "sikkim",
+        "area": "gangtok"
+    },
+    {
+        "city": "salem",
+        "area": "rajarajan-nagar"
+    },
+    {
+        "city": "salem",
+        "area": "rangapuram"
+    },
+    {
+        "city": "warangal",
+        "area": "kothawada"
+    },
+    {
+        "city": "tripura",
+        "area": "agartala"
+    },
+    {
+        "city": "moradabad",
+        "area": "moradabad"
+    },
+    {
+        "city": "malda",
+        "area": "malda"
+    },
+    {
+        "city": "nellore",
+        "area": "bank-colony"
+    },
+    {
+        "city": "nellore",
+        "area": "saraswathi-nagar"
+    },
+    {
+        "city": "guntur",
+        "area": "kothapeta"
+    },
+    {
+        "city": "guntur",
+        "area": "kommineni-nagar"
+    },
+    {
+        "city": "kurnool",
+        "area": "kallur"
+    },
+    {
+        "city": "kurnool",
+        "area": "sree-rama-nagar"
+    },
+    {
+        "city": "anantapur",
+        "area": "anantapur"
+    },
+    {
+        "city": "darbhanga",
+        "area": "darbhanga"
+    },
+    {
+        "city": "ujjain",
+        "area": "ujjain"
+    },
+    {
+        "city": "satna",
+        "area": "satna"
+    },
+    {
+        "city": "kolhapur",
+        "area": "kolhapur"
+    },
+    {
+        "city": "jalgaon",
+        "area": "jalgaon"
+    },
+    {
+        "city": "solapur",
+        "area": "solapur"
+    },
+    {
+        "city": "bhilwara",
+        "area": "bhilwara"
+    },
+    {
+        "city": "alwar",
+        "area": "alwar"
+    },
+    {
+        "city": "vellore",
+        "area": "vellore"
+    },
+    {
+        "city": "tiruvallur",
+        "area": "tiruvallur"
+    },
+    {
+        "city": "coimbatore",
+        "area": "coimbatore"
+    },
+    {
+        "city": "bhuj",
+        "area": "new-bhuj"
+    },
+    {
+        "city": "visakhapatnam",
+        "area": "sujathanagar"
+    },
+    {
+        "city": "visakhapatnam",
+        "area": "mvpcolony"
+    },
+    {
+        "city": "visakhapatnam",
+        "area": "maharanipeta"
+    },
+    {
+        "city": "visakhapatnam",
+        "area": "mvpcolony"
+    },
+    {
+        "city": "visakhapatnam",
+        "area": "mvpcolony"
+    },
+    {
+        "city": "visakhapatnam",
+        "area": "gajuwaka"
+    },
+    {
+        "city": "visakhapatnam",
+        "area": "madhurawada"
+    },
+    {
+        "city": "visakhapatnam",
+        "area": "mvpcolony"
+    },
+    {
+        "city": "guwahati",
+        "area": "paltanbazar"
+    },
+    {
+        "city": "guwahati",
+        "area": "dispur"
+    },
+    {
+        "city": "guwahati",
+        "area": "gsroad"
+    },
+    {
+        "city": "guwahati",
+        "area": "gsroad"
+    },
+    {
+        "city": "guwahati",
+        "area": "dharapur"
+    },
+    {
+        "city": "guwahati",
+        "area": "paltanbazar"
+    },
+    {
+        "city": "guwahati",
+        "area": "paltanbazar"
+    },
+    {
+        "city": "patna",
+        "area": "shastrinagar"
+    },
+    {
+        "city": "patna",
+        "area": "shastrinagar"
+    },
+    {
+        "city": "patna",
+        "area": "shastrinagar"
+    },
+    {
+        "city": "patna",
+        "area": "kidwaipuri"
+    },
+    {
+        "city": "raipur",
+        "area": "gudhiyari"
+    },
+    {
+        "city": "raipur",
+        "area": "gudhiyari"
+    },
+    {
+        "city": "raipur",
+        "area": "vishalnagar"
+    },
+    {
+        "city": "raipur",
+        "area": "vishalnagar"
+    },
+    {
+        "city": "raipur",
+        "area": "moudhapara"
+    },
+    {
+        "city": "raipur",
+        "area": "vishalnagar"
+    },
+    {
+        "city": "raipur",
+        "area": "moudhapara"
+    },
+    {
+        "city": "gurugram",
+        "area": "palamvihar"
+    },
+    {
+        "city": "gurugram",
+        "area": "dlfcity"
+    },
+    {
+        "city": "gurugram",
+        "area": "sohnaroad"
+    },
+    {
+        "city": "gurugram",
+        "area": "dlfcity"
+    },
+    {
+        "city": "gurugram",
+        "area": "palamvihar"
+    },
+    {
+        "city": "ambala",
+        "area": "baldevnagar"
+    },
+    {
+        "city": "panipat",
+        "area": "sector40"
+    },
+    {
+        "city": "panipat",
+        "area": "sector18"
+    },
+    {
+        "city": "rohtak",
+        "area": "kirpalnagar"
+    },
+    {
+        "city": "rohtak",
+        "area": "sector4"
+    },
+    {
+        "city": "bhopal",
+        "area": "mpnagar"
+    },
+    {
+        "city": "bhopal",
+        "area": "newmarket"
+    },
+    {
+        "city": "bhopal",
+        "area": "mpnagar"
+    },
+    {
+        "city": "bhopal",
+        "area": "mpnagar"
+    },
+    {
+        "city": "bhopal",
+        "area": "mpnagar"
+    },
+    {
+        "city": "bhopal",
+        "area": "mpnagar"
+    },
+    {
+        "city": "bhopal",
+        "area": "areracolony"
+    },
+    {
+        "city": "bhopal",
+        "area": "mpnagar"
+    },
+    {
+        "city": "bhopal",
+        "area": "mpnagar"
+    },
+    {
+        "city": "indore",
+        "area": "rajendranagar"
+    },
+    {
+        "city": "indore",
+        "area": "vijaynagar"
+    },
+    {
+        "city": "indore",
+        "area": "rajendranagar"
+    },
+    {
+        "city": "indore",
+        "area": "sudamanagar"
+    },
+    {
+        "city": "indore",
+        "area": "vijaynagar"
+    },
+    {
+        "city": "indore",
+        "area": "vijaynagar"
+    },
+    {
+        "city": "mumbai",
+        "area": "andheri"
+    },
+    {
+        "city": "mumbai",
+        "area": "andheri"
+    },
+    {
+        "city": "mumbai",
+        "area": "andheri"
+    },
+    {
+        "city": "mumbai",
+        "area": "malad"
+    },
+    {
+        "city": "mumbai",
+        "area": "marol"
+    },
+    {
+        "city": "mumbai",
+        "area": "dighe"
+    },
+    {
+        "city": "mumbai",
+        "area": "goregaon"
+    },
+    {
+        "city": "mumbai",
+        "area": "powai"
+    },
+    {
+        "city": "mumbai",
+        "area": "andheri"
+    },
+    {
+        "city": "mumbai",
+        "area": "navimumbai"
+    },
+    {
+        "city": "mumbai",
+        "area": "andheri"
+    },
+    {
+        "city": "mumbai",
+        "area": "andheri"
+    },
+    {
+        "city": "mumbai",
+        "area": "andheri"
+    },
+    {
+        "city": "mumbai",
+        "area": "chembur"
+    },
+    {
+        "city": "mumbai",
+        "area": "andheri"
+    },
+    {
+        "city": "mumbai",
+        "area": "powai"
+    },
+    {
+        "city": "mumbai",
+        "area": "vashi"
+    },
+    {
+        "city": "mumbai",
+        "area": "andheri"
+    },
+    {
+        "city": "mumbai",
+        "area": "andheri"
+    },
+    {
+        "city": "pune",
+        "area": "wagholi"
+    },
+    {
+        "city": "pune",
+        "area": "vimannagar"
+    },
+    {
+        "city": "pune",
+        "area": "koregaonpark"
+    },
+    {
+        "city": "pune",
+        "area": "bhosari"
+    },
+    {
+        "city": "pune",
+        "area": "koregaonpark"
+    },
+    {
+        "city": "pune",
+        "area": "kharadi"
+    },
+    {
+        "city": "pune",
+        "area": "kharadi"
+    },
+    {
+        "city": "pune",
+        "area": "vimannagar"
+    },
+    {
+        "city": "pune",
+        "area": "chakan"
+    },
+    {
+        "city": "nagpur",
+        "area": "manishnagar"
+    },
+    {
+        "city": "nagpur",
+        "area": "manishnagar"
+    },
+    {
+        "city": "nagpur",
+        "area": "manishnagar"
+    },
+    {
+        "city": "nagpur",
+        "area": "manishnagar"
+    },
+    {
+        "city": "nashik",
+        "area": "nashikroad"
+    },
+    {
+        "city": "nashik",
+        "area": "nashikroad"
+    },
+    {
+        "city": "nashik",
+        "area": "belapur"
+    },
+    {
+        "city": "nashik",
+        "area": "nashikroad"
+    },
+    {
+        "city": "nashik",
+        "area": "nashikroad"
+    },
+    {
+        "city": "amritsar",
+        "area": "amritsarcantt"
+    },
+    {
+        "city": "amritsar",
+        "area": "kartarnagar"
+    },
+    {
+        "city": "ludhiana",
+        "area": "modeltown"
+    },
+    {
+        "city": "jalandhar",
+        "area": "modeltown"
+    },
+    {
+        "city": "jalandhar",
+        "area": "goldenavenue"
+    },
+    {
+        "city": "jalandhar",
+        "area": "modeltown"
+    },
+    {
+        "city": "jalandhar",
+        "area": "modeltown"
+    },
+    {
+        "city": "jalandhar",
+        "area": "modeltown"
+    },
+    {
+        "city": "patiala",
+        "area": "ghumannagar"
+    },
+    {
+        "city": "patiala",
+        "area": "charanbagh"
+    },
+    {
+        "city": "patiala",
+        "area": "charanbagh"
+    },
+    {
+        "city": "patiala",
+        "area": "tripuri"
+    },
+    {
+        "city": "patiala",
+        "area": "ghumannagar"
+    },
+    {
+        "city": "bathinda",
+        "area": "modeltown"
+    },
+    {
+        "city": "bathinda",
+        "area": "multaniaroad"
+    },
+    {
+        "city": "mohali",
+        "area": "kharar"
+    },
+    {
+        "city": "jaipur",
+        "area": "durgapura"
+    },
+    {
+        "city": "jaipur",
+        "area": "civillines"
+    },
+    {
+        "city": "jaipur",
+        "area": "malviyanagar"
+    },
+    {
+        "city": "jaipur",
+        "area": "mansarovar"
+    },
+    {
+        "city": "jaipur",
+        "area": "chandpole"
+    },
+    {
+        "city": "jaipur",
+        "area": "banipark"
+    },
+    {
+        "city": "jaipur",
+        "area": "vidhyadharnagar"
+    },
+    {
+        "city": "jodhpur",
+        "area": "gayatrinagar"
+    },
+    {
+        "city": "kota",
+        "area": "vigyannagar"
+    },
+    {
+        "city": "kota",
+        "area": "talwandi"
+    },
+    {
+        "city": "kota",
+        "area": "vigyannagar"
+    },
+    {
+        "city": "kota",
+        "area": "vigyannagar"
+    },
+    {
+        "city": "ajmer",
+        "area": "panchsheelnagar"
+    },
+    {
+        "city": "ajmer",
+        "area": "panchsheelnagar"
+    },
+    {
+        "city": "ajmer",
+        "area": "ishalinagar"
+    },
+    {
+        "city": "ajmer",
+        "area": "ishalinagar"
+    },
+    {
+        "city": "lucknow",
+        "area": "alambagh"
+    },
+    {
+        "city": "lucknow",
+        "area": "gomtinagar"
+    },
+    {
+        "city": "lucknow",
+        "area": "gomtinagar"
+    },
+    {
+        "city": "lucknow",
+        "area": "indiranagar"
+    },
+    {
+        "city": "lucknow",
+        "area": "indiranagar"
+    },
+    {
+        "city": "lucknow",
+        "area": "gomtinagar"
+    },
+    {
+        "city": "kanpur",
+        "area": "tilaknagar"
+    },
+    {
+        "city": "kanpur",
+        "area": "kidwainagar"
+    },
+    {
+        "city": "kanpur",
+        "area": "tilaknagar"
+    },
+    {
+        "city": "kanpur",
+        "area": "tilaknagar"
+    },
+    {
+        "city": "kanpur",
+        "area": "tilaknagar"
+    },
+    {
+        "city": "kanpur",
+        "area": "keshavpuram"
+    },
+    {
+        "city": "agra",
+        "area": "shastripuram"
+    },
+    {
+        "city": "agra",
+        "area": "fatehabadroad"
+    },
+    {
+        "city": "agra",
+        "area": "awasvikascolony"
+    },
+    {
+        "city": "agra",
+        "area": "kamlanagar"
+    },
+    {
+        "city": "agra",
+        "area": "tajnagri"
+    },
+    {
+        "city": "agra",
+        "area": "fatehabadroad"
+    },
+    {
+        "city": "agra",
+        "area": "fatehabadroad"
+    },
+    {
+        "city": "agra",
+        "area": "fatehabadroad"
+    },
+    {
+        "city": "varanasi",
+        "area": "shivpur"
+    },
+    {
+        "city": "allahabad",
+        "area": "jhalwa"
+    },
+    {
+        "city": "allahabad",
+        "area": "naini"
+    },
+    {
+        "city": "ghaziabad",
+        "area": "indirapuram"
+    },
+    {
+        "city": "ghaziabad",
+        "area": "vasundhara"
+    },
+    {
+        "city": "ghaziabad",
+        "area": "lalkuan"
+    },
+    {
+        "city": "ghaziabad",
+        "area": "chandernagar"
+    },
+    {
+        "city": "ghaziabad",
+        "area": "vaishali"
+    },
+    {
+        "city": "ghaziabad",
+        "area": "chandernagar"
+    },
+    {
+        "city": "bareilly",
+        "area": "dohraroad"
+    },
+    {
+        "city": "bareilly",
+        "area": "dohraroad"
+    },
+    {
+        "city": "bareilly",
+        "area": "bhartaul"
+    },
+    {
+        "city": "bareilly",
+        "area": "bhartaul"
+    },
+    {
+        "city": "bangalore",
+        "area": "mgroad"
+    },
+    {
+        "city": "bangalore",
+        "area": "indiranagar"
+    },
+    {
+        "city": "bangalore",
+        "area": "mgroad"
+    },
+    {
+        "city": "bangalore",
+        "area": "vijayanagar"
+    },
+    {
+        "city": "bangalore",
+        "area": "jayanagar"
+    },
+    {
+        "city": "bangalore",
+        "area": "indiranagar"
+    },
+    {
+        "city": "bangalore",
+        "area": "marathahalli"
+    },
+    {
+        "city": "bangalore",
+        "area": "banashankari"
+    },
+    {
+        "city": "bangalore",
+        "area": "electroniccity"
+    },
+    {
+        "city": "bangalore",
+        "area": "hsrlayout"
+    },
+    {
+        "city": "bangalore",
+        "area": "mgroad"
+    },
+    {
+        "city": "bangalore",
+        "area": "btmlayout"
+    },
+    {
+        "city": "bangalore",
+        "area": "oldairportroad"
+    },
+    {
+        "city": "bangalore",
+        "area": "jpnagar"
+    },
+    {
+        "city": "bangalore",
+        "area": "majestic"
+    },
+    {
+        "city": "bangalore",
+        "area": "electroniccity"
+    },
+    {
+        "city": "bangalore",
+        "area": "banaswadi"
+    },
+    {
+        "city": "delhi",
+        "area": "saket"
+    },
+    {
+        "city": "delhi",
+        "area": "mahipalpur"
+    },
+    {
+        "city": "delhi",
+        "area": "paharganj"
+    },
+    {
+        "city": "delhi",
+        "area": "janakpuri"
+    },
+    {
+        "city": "delhi",
+        "area": "aerocity"
+    },
+    {
+        "city": "delhi",
+        "area": "mahipalpur"
+    },
+    {
+        "city": "delhi",
+        "area": "paharganj"
+    },
+    {
+        "city": "delhi",
+        "area": "aerocity"
+    },
+    {
+        "city": "delhi",
+        "area": "karolbagh"
+    },
+    {
+        "city": "delhi",
+        "area": "aerocity"
+    },
+    {
+        "city": "delhi",
+        "area": "patelnagar"
+    },
+    {
+        "city": "delhi",
+        "area": "mahipalpur"
+    },
+    {
+        "city": "delhi",
+        "area": "aerocity"
+    },
+    {
+        "city": "delhi",
+        "area": "aerocity"
+    },
+    {
+        "city": "delhi",
+        "area": "laxminagar"
+    },
+    {
+        "city": "delhi",
+        "area": "aerocity"
+    },
+    {
+        "city": "delhi",
+        "area": "paharganj"
+    },
+    {
+        "city": "delhi",
+        "area": "paharganj"
+    },
+    {
+        "city": "delhi",
+        "area": "aerocity"
+    },
+    {
+        "city": "delhi",
+        "area": "chanakyapuri"
+    },
+    {
+        "city": "delhi",
+        "area": "aerocity"
+    },
+    {
+        "city": "delhi",
+        "area": "munirka"
+    },
+    {
+        "city": "delhi",
+        "area": "patelnagar"
+    },
+    {
+        "city": "delhi",
+        "area": "nizamuddin"
+    },
+    {
+        "city": "delhi",
+        "area": "mahipalpur"
+    },
+    {
+        "city": "delhi",
+        "area": "laxminagar"
+    },
+    {
+        "city": "delhi",
+        "area": "delhiairport"
+    },
+    {
+        "city": "delhi",
+        "area": "lajpatnagar"
+    },
+    {
+        "city": "delhi",
+        "area": "mahipalpur"
+    },
+    {
+        "city": "delhi",
+        "area": "munirka"
+    },
+    {
+        "city": "delhi",
+        "area": "mahipalpur"
+    },
+    {
+        "city": "delhi",
+        "area": "aerocity"
+    },
+    {
+        "city": "delhi",
+        "area": "greaterkailash"
+    },
+    {
+        "city": "delhi",
+        "area": "mayurvihar"
+    },
+    {
+        "city": "delhi",
+        "area": "rohini"
+    },
+    {
+        "city": "delhi",
+        "area": "mahipalpur"
+    },
+    {
+        "city": "delhi",
+        "area": "chattarpur"
+    },
+    {
+        "city": "delhi",
+        "area": "karolbagh"
+    },
+    {
+        "city": "delhi",
+        "area": "aerocity"
+    },
+    {
+        "city": "delhi",
+        "area": "janakpuri"
+    },
+    {
+        "city": "delhi",
+        "area": "saket"
+    },
+    {
+        "city": "delhi",
+        "area": "laxminagar"
+    },
+    {
+        "city": "delhi",
+        "area": "aerocity"
+    },
+    {
+        "city": "delhi",
+        "area": "mahipalpur"
+    },
+    {
+        "city": "delhi",
+        "area": "munirka"
+    },
+    {
+        "city": "delhi",
+        "area": "hauzkhas"
+    },
+    {
+        "city": "delhi",
+        "area": "munirka"
+    },
+    {
+        "city": "delhi",
+        "area": "okhla"
+    },
+    {
+        "city": "delhi",
+        "area": "aerocity"
+    },
+    {
+        "city": "delhi",
+        "area": "paharganj"
+    },
+    {
+        "city": "delhi",
+        "area": "saket"
+    },
+    {
+        "city": "delhi",
+        "area": "faridabad"
+    },
+    {
+        "city": "delhi",
+        "area": "shahdara"
+    },
+    {
+        "city": "delhi",
+        "area": "kalkaji"
+    },
+    {
+        "city": "delhi",
+        "area": "lajpatnagar"
+    },
+    {
+        "city": "delhi",
+        "area": "lajpatnagar"
+    },
+    {
+        "city": "delhi",
+        "area": "chanakyapuri"
+    },
+    {
+        "city": "hyderabad",
+        "area": "amberpet"
+    },
+    {
+        "city": "hyderabad",
+        "area": "madhapur"
+    },
+    {
+        "city": "hyderabad",
+        "area": "amberpet"
+    },
+    {
+        "city": "hyderabad",
+        "area": "banjarahills"
+    },
+    {
+        "city": "hyderabad",
+        "area": "gachibowli"
+    },
+    {
+        "city": "hyderabad",
+        "area": "madhapur"
+    },
+    {
+        "city": "hyderabad",
+        "area": "banjarahills"
+    },
+    {
+        "city": "hyderabad",
+        "area": "kukatpally"
+    },
+    {
+        "city": "hyderabad",
+        "area": "kondapur"
+    },
+    {
+        "city": "hyderabad",
+        "area": "begumpet"
+    },
+    {
+        "city": "hyderabad",
+        "area": "somajiguda"
+    },
+    {
+        "city": "hyderabad",
+        "area": "nallagandla"
+    },
+    {
+        "city": "hyderabad",
+        "area": "jubileehills"
+    },
+    {
+        "city": "hyderabad",
+        "area": "banjarahills"
+    },
+    {
+        "city": "hyderabad",
+        "area": "jubileehills"
+    },
+    {
+        "city": "hyderabad",
+        "area": "madhapur"
+    },
+    {
+        "city": "hyderabad",
+        "area": "banjarahills"
+    },
+    {
+        "city": "hyderabad",
+        "area": "kondapur"
+    },
+    {
+        "city": "hyderabad",
+        "area": "jubileehills"
+    },
+    {
+        "city": "hyderabad",
+        "area": "kukatpally"
+    },
+    {
+        "city": "hyderabad",
+        "area": "hiteccity"
+    },
+    {
+        "city": "hyderabad",
+        "area": "gachibowli"
+    },
+    {
+        "city": "hyderabad",
+        "area": "madhapur"
+    },
+    {
+        "city": "hyderabad",
+        "area": "hiteccity"
+    },
+    {
+        "city": "kolkata",
+        "area": "dumdum"
+    },
+    {
+        "city": "kolkata",
+        "area": "jadavpur"
+    },
+    {
+        "city": "kolkata",
+        "area": "howrah"
+    },
+    {
+        "city": "kolkata",
+        "area": "howrah"
+    },
+    {
+        "city": "kolkata",
+        "area": "newtown"
+    },
+    {
+        "city": "kolkata",
+        "area": "parkstreet"
+    },
+    {
+        "city": "kolkata",
+        "area": "newtown"
+    },
+    {
+        "city": "kolkata",
+        "area": "durgapur"
+    },
+    {
+        "city": "kolkata",
+        "area": "dumdum"
+    },
+    {
+        "city": "chennai",
+        "area": "tnagar"
+    },
+    {
+        "city": "chennai",
+        "area": "annanagar"
+    },
+    {
+        "city": "chennai",
+        "area": "guindy"
+    },
+    {
+        "city": "chennai",
+        "area": "vellore"
+    },
+    {
+        "city": "chennai",
+        "area": "ambattur"
+    },
+    {
+        "city": "chennai",
+        "area": "tnagar"
+    },
+    {
+        "city": "chennai",
+        "area": "tnagar"
+    },
+    {
+        "city": "chennai",
+        "area": "pudupet"
+    },
+    {
+        "city": "chennai",
+        "area": "ambattur"
+    },
+    {
+        "city": "chennai",
+        "area": "omrroad"
+    },
+    {
+        "city": "chennai",
+        "area": "velachery"
+    },
+    {
+        "city": "chennai",
+        "area": "tnagar"
+    },
+    {
+        "city": "goa",
+        "area": "calangute"
+    },
+    {
+        "city": "goa",
+        "area": "northgoa"
+    },
+    {
+        "city": "goa",
+        "area": "candolim"
+    },
+    {
+        "city": "goa",
+        "area": "vagator"
+    },
+    {
+        "city": "goa",
+        "area": "northgoa"
+    },
+    {
+        "city": "goa",
+        "area": "northgoa"
+    },
+    {
+        "city": "goa",
+        "area": "bagabeach"
+    },
+    {
+        "city": "goa",
+        "area": "northgoa"
+    },
+    {
+        "city": "goa",
+        "area": "colvabeach"
+    },
+    {
+        "city": "goa",
+        "area": "candolim"
+    },
+    {
+        "city": "goa",
+        "area": "northgoa"
+    },
+    {
+        "city": "goa",
+        "area": "northgoa"
+    },
+    {
+        "city": "zirakpur",
+        "area": "viproad"
+    },
+    {
+        "city": "zirakpur",
+        "area": "dhakoli"
+    },
+    {
+        "city": "zirakpur",
+        "area": "kishanpura"
+    },
+    {
+        "city": "ahmedabad",
+        "area": "navrangpura"
+    },
+    {
+        "city": "ahmedabad",
+        "area": "ambawadi"
+    },
+    {
+        "city": "ahmedabad",
+        "area": "amraiwadi"
+    },
+    {
+        "city": "ahmedabad",
+        "area": "ambawadi"
+    },
+    {
+        "city": "ahmedabad",
+        "area": "ambawadi"
+    },
+    {
+        "city": "ahmedabad",
+        "area": "vastrapur"
+    },
+    {
+        "city": "ahmedabad",
+        "area": "vastrapur"
+    },
+    {
+        "city": "ahmedabad",
+        "area": "vastrapur"
+    },
+    {
+        "city": "ahmedabad",
+        "area": "vastrapur"
+    },
+    {
+        "city": "ahmedabad",
+        "area": "ambawadi"
+    },
+    {
+        "city": "ahmedabad",
+        "area": "vastrapur"
+    },
+    {
+        "city": "ahmedabad",
+        "area": "amraiwadi"
+    },
+    {
+        "city": "surat",
+        "area": "athwa"
+    },
+    {
+        "city": "surat",
+        "area": "vesu"
+    },
+    {
+        "city": "surat",
+        "area": "parlepoint"
+    },
+    {
+        "city": "surat",
+        "area": "piplod"
+    },
+    {
+        "city": "surat",
+        "area": "athwa"
+    },
+    {
+        "city": "surat",
+        "area": "vesu"
+    },
+    {
+        "city": "surat",
+        "area": "vesu"
+    },
+    {
+        "city": "surat",
+        "area": "kadodara"
+    },
+    {
+        "city": "rajkot",
+        "area": "madhapar"
+    },
+    {
+        "city": "rajkot",
+        "area": "kalawadroad"
+    },
+    {
+        "city": "rajkot",
+        "area": "kalawadroad"
+    },
+    {
+        "city": "rajkot",
+        "area": "kalawadroad"
+    },
+    {
+        "city": "rajkot",
+        "area": "madhapar"
+    },
+    {
+        "city": "rajkot",
+        "area": "kalawadroad"
+    },
+    {
+        "city": "rajkot",
+        "area": "nanamava"
+    },
+    {
+        "city": "rajkot",
+        "area": "kalawadroad"
+    },
+    {
+        "city": "bhubaneswar",
+        "area": "patia"
+    },
+    {
+        "city": "bhubaneswar",
+        "area": "saheednagar"
+    },
+    {
+        "city": "bhubaneswar",
+        "area": "nayapalli"
+    },
+    {
+        "city": "bhubaneswar",
+        "area": "chandrasekharpur"
+    },
+    {
+        "city": "bhubaneswar",
+        "area": "saheednagar"
+    },
+    {
+        "city": "bhubaneswar",
+        "area": "patia"
+    },
+    {
+        "city": "bhubaneswar",
+        "area": "chandrasekharpur"
+    },
+    {
+        "city": "bhubaneswar",
+        "area": "chandrasekharpur"
+    },
+    {
+        "city": "bhubaneswar",
+        "area": "chandrasekharpur"
+    },
+    {
+        "city": "bhubaneswar",
+        "area": "saheednagar"
+    },
+    {
+        "city": "bhubaneswar",
+        "area": "patia"
+    },
+    {
+        "city": "bhubaneswar",
+        "area": "patia"
+    },
+    {
+        "city": "bhubaneswar",
+        "area": "patia"
+    },
+    {
+        "city": "bhubaneswar",
+        "area": "patia"
+    },
+    {
+        "city": "bhubaneswar",
+        "area": "patia"
+    },
+    {
+        "city": "bhubaneswar",
+        "area": "nayapalli"
+    },
+    {
+        "city": "bhubaneswar",
+        "area": "nayapalli"
+    },
+    {
+        "city": "dehradun",
+        "area": "premnagar"
+    },
+    {
+        "city": "dehradun",
+        "area": "premnagar"
+    },
+    {
+        "city": "dehradun",
+        "area": "rajpurroad"
+    },
+    {
+        "city": "cuttack",
+        "area": "balasore"
+    },
+    {
+        "city": "cuttack",
+        "area": "bargarh"
+    },
+    {
+        "city": "cuttack",
+        "area": "bargarh"
+    },
+    {
+        "city": "cuttack",
+        "area": "balasore"
+    },
+    {
+        "city": "cuttack",
+        "area": "bargarh"
+    },
+    {
+        "city": "cuttack",
+        "area": "bargarh"
+    },
+    {
+        "city": "cuttack",
+        "area": "bargarh"
+    },
+    {
+        "city": "cuttack",
+        "area": "balasore"
+    },
+    {
+        "city": "cuttack",
+        "area": "balasore"
+    },
+    {
+        "city": "cuttack",
+        "area": "balasore"
+    },
+    {
+        "city": "kochi",
+        "area": "ernakulam"
+    },
+    {
+        "city": "kochi",
+        "area": "tripunithura"
+    },
+    {
+        "city": "kochi",
+        "area": "edappally"
+    },
+    {
+        "city": "kochi",
+        "area": "tripunithura"
+    },
+    {
+        "city": "kochi",
+        "area": "kakkanad"
+    },
+    {
+        "city": "kochi",
+        "area": "ernakulam"
+    },
+    {
+        "city": "noida",
+        "area": "golfcourse"
+    },
+    {
+        "city": "noida",
+        "area": "attamarket"
+    },
+    {
+        "city": "noida",
+        "area": "sector15"
+    },
+    {
+        "city": "noida",
+        "area": "sector15"
+    },
+    {
+        "city": "noida",
+        "area": "attamarket"
+    },
+    {
+        "city": "ranchi",
+        "area": "lalpurchowk"
+    },
+    {
+        "city": "ranchi",
+        "area": "lalpurchowk"
+    },
+    {
+        "city": "udaipur",
+        "area": "shobhagpura"
+    },
+    {
+        "city": "udaipur",
+        "area": "balangir"
+    },
+    {
+        "city": "udaipur",
+        "area": "shobhagpura"
+    },
+    {
+        "city": "udaipur",
+        "area": "panchwati"
+    },
+    {
+        "city": "udaipur",
+        "area": "ambamata"
+    },
+    {
+        "city": "udaipur",
+        "area": "dahisar"
+    },
+    {
+        "city": "udaipur",
+        "area": "panchwati"
+    },
+    {
+        "city": "mangalore",
+        "area": "derebail"
+    },
+    {
+        "city": "mangalore",
+        "area": "moodabidri"
+    },
+    {
+        "city": "mangalore",
+        "area": "bejai"
+    },
+    {
+        "city": "mangalore",
+        "area": "kadri"
+    },
+    {
+        "city": "mangalore",
+        "area": "bejai"
+    },
+    {
+        "city": "mangalore",
+        "area": "moodabidri"
+    },
+    {
+        "city": "mangalore",
+        "area": "surathkal"
+    },
+    {
+        "city": "mangalore",
+        "area": "kadri"
+    },
+    {
+        "city": "mysore",
+        "area": "gokulam"
+    },
+    {
+        "city": "mysore",
+        "area": "gokulam"
+    },
+    {
+        "city": "mysore",
+        "area": "bannimantap"
+    },
+    {
+        "city": "mysore",
+        "area": "agrahara"
+    },
+    {
+        "city": "mysore",
+        "area": "agrahara"
+    },
+    {
+        "city": "mysore",
+        "area": "agrahara"
+    },
+    {
+        "city": "mysore",
+        "area": "gokulam"
+    },
+    {
+        "city": "chandigarh",
+        "area": "sector17"
+    },
+    {
+        "city": "chandigarh",
+        "area": "sector17"
+    },
+    {
+        "city": "chandigarh",
+        "area": "sector24"
+    },
+    {
+        "city": "chandigarh",
+        "area": "attawa"
+    },
+    {
+        "city": "manali",
+        "area": "aleo"
+    },
+    {
+        "city": "manali",
+        "area": "oldmanali"
+    },
+    {
+        "city": "manali",
+        "area": "oldmanali"
+    },
+    {
+        "city": "manali",
+        "area": "oldmanali"
+    },
+    {
+        "city": "meerut",
+        "area": "ganganagar"
+    },
+    {
+        "city": "jhansi",
+        "area": "sipribazar"
+    },
+    {
+        "city": "jhansi",
+        "area": "nandanpura"
+    },
+    {
+        "city": "jhansi",
+        "area": "hansari"
+    },
+    {
+        "city": "jhansi",
+        "area": "sipribazar"
+    },
+    {
+        "city": "haridwar",
+        "area": "roshanabad"
+    },
+    {
+        "city": "haridwar",
+        "area": "shivaliknagar"
+    },
+    {
+        "city": "mussoorie",
+        "area": "mallroad"
+    },
+    {
+        "city": "mussoorie",
+        "area": "mallroad"
+    },
+    {
+        "city": "vijayawada",
+        "area": "jayalaxminagar"
+    },
+    {
+        "city": "vijayawada",
+        "area": "kanuru"
+    },
+    {
+        "city": "vijayawada",
+        "area": "jayalaxminagar"
+    },
+    {
+        "city": "vijayawada",
+        "area": "jayalaxminagar"
+    },
+    {
+        "city": "vadodara",
+        "area": "gorwa"
+    },
+    {
+        "city": "vadodara",
+        "area": "gorwa"
+    },
+    {
+        "city": "vadodara",
+        "area": "navinnewsama"
+    },
+    {
+        "city": "vadodara",
+        "area": "parlepoint"
+    },
+    {
+        "city": "vadodara",
+        "area": "gorwa"
+    },
+    {
+        "city": "vadodara",
+        "area": "gorwa"
+    },
+    {
+        "city": "vadodara",
+        "area": "gorwa"
+    },
+    {
+        "city": "vadodara",
+        "area": "gorwa"
+    },
+    {
+        "city": "faridabad",
+        "area": "ashokaenclave"
+    },
+    {
+        "city": "gwalior",
+        "area": "dongarpur"
+    },
+    {
+        "city": "shimla",
+        "area": "tutikandi"
+    },
+    {
+        "city": "shimla",
+        "area": "tutikandi"
+    },
+    {
+        "city": "shimla",
+        "area": "tutikandi"
+    },
+    {
+        "city": "shimla",
+        "area": "tutikandi"
+    },
+    {
+        "city": "mathura",
+        "area": "mahavan"
+    },
+    {
+        "city": "mathura",
+        "area": "mahavan"
+    },
+    {
+        "city": "mathura",
+        "area": "mahavan"
+    },
+    {
+        "city": "mathura",
+        "area": "mahavan"
+    },
+    {
+        "city": "mathura",
+        "area": "mahavan"
+    },
+    {
+        "city": "mathura",
+        "area": "mahavan"
+    },
+    {
+        "city": "mathura",
+        "area": "mahavan"
+    },
+    {
+        "city": "mathura",
+        "area": "mahavan"
+    },
+    {
+        "city": "jamshedpur",
+        "area": "azadnagar"
+    },
+    {
+        "city": "jamshedpur",
+        "area": "azadnagar"
+    },
+    {
+        "city": "jamshedpur",
+        "area": "azadnagar"
+    },
+    {
+        "city": "jamshedpur",
+        "area": "sonari"
+    },
+    {
+        "city": "jamshedpur",
+        "area": "bistupur"
+    },
+    {
+        "city": "jamshedpur",
+        "area": "bagberacolony"
+    },
+    {
+        "city": "aurangabad",
+        "area": "garkheda"
+    },
+    {
+        "city": "aurangabad",
+        "area": "garkheda"
+    },
+    {
+        "city": "aurangabad",
+        "area": "sevenhills"
+    },
+    {
+        "city": "aurangabad",
+        "area": "sevenhills"
+    },
+    {
+        "city": "bikaner",
+        "area": "gangashahar"
+    },
+    {
+        "city": "bikaner",
+        "area": "gangashahar"
+    },
+    {
+        "city": "bikaner",
+        "area": "udasar"
+    },
+    {
+        "city": "bikaner",
+        "area": "gangashahar"
+    },
+    {
+        "city": "bikaner",
+        "area": "gangashahar"
+    },
+    {
+        "city": "bikaner",
+        "area": "gangashahar"
+    },
+    {
+        "city": "bikaner",
+        "area": "gangashahar"
+    },
+    {
+        "city": "bikaner",
+        "area": "gangashahar"
+    },
+    {
+        "city": "jabalpur",
+        "area": "katangiroad"
+    },
+    {
+        "city": "jabalpur",
+        "area": "wrighttown"
+    },
+    {
+        "city": "jabalpur",
+        "area": "karmeta"
+    },
+    {
+        "city": "jabalpur",
+        "area": "gwarighat"
+    },
+    {
+        "city": "thane",
+        "area": "majiwada"
+    },
+    {
+        "city": "thane",
+        "area": "mumbra"
+    },
+    {
+        "city": "thane",
+        "area": "majiwada"
+    },
+    {
+        "city": "thane",
+        "area": "majiwada"
+    },
+    {
+        "city": "thane",
+        "area": "mumbra"
+    },
+    {
+        "city": "thane",
+        "area": "mumbra"
+    },
+    {
+        "city": "thane",
+        "area": "majiwada"
+    },
+    {
+        "city": "rishikesh",
+        "area": "shyampur"
+    },
+    {
+        "city": "rishikesh",
+        "area": "idplcolony"
+    },
+    {
+        "city": "rishikesh",
+        "area": "gumaniwala"
+    },
+    {
+        "city": "rishikesh",
+        "area": "shyampur"
+    },
+    {
+        "city": "rishikesh",
+        "area": "gumaniwala"
+    },
+    {
+        "city": "rishikesh",
+        "area": "gumaniwala"
+    },
+    {
+        "city": "rishikesh",
+        "area": "gumaniwala"
+    },
+    {
+        "city": "rishikesh",
+        "area": "idplcolony"
+    },
+    {
+        "city": "rishikesh",
+        "area": "idplcolony"
+    },
+    {
+        "city": "satara",
+        "area": "powainaka"
+    },
+    {
+        "city": "satara",
+        "area": "powainaka"
+    },
+    {
+        "city": "satara",
+        "area": "powainaka"
+    },
+    {
+        "city": "satara",
+        "area": "powainaka"
+    },
+    {
+        "city": "satara",
+        "area": "guruwarpeth"
+    },
+    {
+        "city": "itanagar",
+        "area": "donicolony"
+    },
+    {
+        "city": "itanagar",
+        "area": "donicolony"
+    },
+    {
+        "city": "itanagar",
+        "area": "bsector"
+    },
+    {
+        "city": "gaya",
+        "area": "kareemganj"
+    },
+    {
+        "city": "gaya",
+        "area": "kareemganj"
+    },
+    {
+        "city": "gaya",
+        "area": "apcolony"
+    },
+    {
+        "city": "muzaffarpur",
+        "area": "sherpur"
+    },
+    {
+        "city": "muzaffarpur",
+        "area": "brahmpura"
+    },
+    {
+        "city": "muzaffarpur",
+        "area": "brahmpura"
+    },
+    {
+        "city": "muzaffarpur",
+        "area": "brahmpura"
+    },
+    {
+        "city": "muzaffarpur",
+        "area": "sherpur"
+    },
+    {
+        "city": "gorakhpur",
+        "area": "nandanagar"
+    },
+    {
+        "city": "gorakhpur",
+        "area": "ghosipurwa"
+    },
+    {
+        "city": "gorakhpur",
+        "area": "ghosipurwa"
+    },
+    {
+        "city": "gorakhpur",
+        "area": "nandanagar"
+    },
+    {
+        "city": "gorakhpur",
+        "area": "ghosipurwa"
+    },
+    {
+        "city": "mehsana",
+        "area": "radhanpurroad"
+    },
+    {
+        "city": "mehsana",
+        "area": "radhanpurroad"
+    },
+    {
+        "city": "bhiwani",
+        "area": "suryanagar"
+    },
+    {
+        "city": "karnal",
+        "area": "sadarbazar"
+    },
+    {
+        "city": "rewari",
+        "area": "krishnanagar"
+    },
+    {
+        "city": "rewari",
+        "area": "krishnanagar"
+    },
+    {
+        "city": "manipur",
+        "area": "imphal"
+    },
+    {
+        "city": "manipur",
+        "area": "imphal"
+    },
+    {
+        "city": "shillong",
+        "area": "shillongcantt"
+    },
+    {
+        "city": "shillong",
+        "area": "shillongcantt"
+    },
+    {
+        "city": "shillong",
+        "area": "shillongcantt"
+    },
+    {
+        "city": "sambalpur",
+        "area": "sambalpur"
+    },
+    {
+        "city": "sambalpur",
+        "area": "sambalpur"
+    },
+    {
+        "city": "sambalpur",
+        "area": "sambalpur"
+    },
+    {
+        "city": "sambalpur",
+        "area": "sambalpur"
+    },
+    {
+        "city": "puri",
+        "area": "puri"
+    },
+    {
+        "city": "puri",
+        "area": "puri"
+    },
+    {
+        "city": "puri",
+        "area": "puri"
+    },
+    {
+        "city": "puri",
+        "area": "puri"
+    },
+    {
+        "city": "puri",
+        "area": "puri"
+    },
+    {
+        "city": "pondicherry",
+        "area": "karaikal"
+    },
+    {
+        "city": "pondicherry",
+        "area": "karaikal"
+    },
+    {
+        "city": "pondicherry",
+        "area": "yanam"
+    },
+    {
+        "city": "pondicherry",
+        "area": "karaikal"
+    },
+    {
+        "city": "sikkim",
+        "area": "gangtok"
+    },
+    {
+        "city": "sikkim",
+        "area": "gangtok"
+    },
+    {
+        "city": "salem",
+        "area": "rajarajannagar"
+    },
+    {
+        "city": "salem",
+        "area": "rajarajannagar"
+    },
+    {
+        "city": "salem",
+        "area": "rajarajannagar"
+    },
+    {
+        "city": "warangal",
+        "area": "kothawada"
+    },
+    {
+        "city": "warangal",
+        "area": "kothawada"
+    },
+    {
+        "city": "tripura",
+        "area": "agartala"
+    },
+    {
+        "city": "tripura",
+        "area": "agartala"
+    },
+    {
+        "city": "tripura",
+        "area": "agartala"
+    },
+    {
+        "city": "malda",
+        "area": "malda"
+    },
+    {
+        "city": "malda",
+        "area": "malda"
+    },
+    {
+        "city": "guntur",
+        "area": "kommineninagar"
+    },
+    {
+        "city": "guntur",
+        "area": "kommineninagar"
+    },
+    {
+        "city": "ujjain",
+        "area": "ujjain"
+    },
+    {
+        "city": "bhilwara",
+        "area": "bhilwara"
+    },
+    {
+        "city": "vellore",
+        "area": "vellore"
+    },
+    {
+        "city": "coimbatore",
+        "area": "coimbatore"
+    },
+    {
+        "city": "aerocity",
+        "area": "vasant-vihar"
+    },
+    {
+        "city": "aerocity",
+        "area": "vasant-kunj"
+    },
+    {
+        "city": "agra",
+        "area": "shastri-puram"
+    },
+    {
+        "city": "agra",
+        "area": "rohta"
+    },
+    {
+        "city": "agra",
+        "area": "khandari"
+    },
+    {
+        "city": "agra",
+        "area": "vinayak-viha"
+    },
+    {
+        "city": "agra",
+        "area": "dewari-road"
+    },
+    {
+        "city": "agra",
+        "area": "taj-nagri"
+    },
+    {
+        "city": "agra",
+        "area": "jaipur-house"
+    },
+    {
+        "city": "agra",
+        "area": "civil-lines-khandari"
+    },
+    {
+        "city": "agra",
+        "area": "loha-mandi"
+    },
+    {
+        "city": "agra",
+        "area": "belanganj"
+    },
+    {
+        "city": "agra",
+        "area": "bhawna-estate"
+    },
+    {
+        "city": "agra",
+        "area": "new-suraksha-vihar-colony"
+    },
+    {
+        "city": "agra",
+        "area": "gwalior-road"
+    },
+    {
+        "city": "agra",
+        "area": "kamla-nagar"
+    },
+    {
+        "city": "agra",
+        "area": "dayal-bagh"
+    },
+    {
+        "city": "agra",
+        "area": "fatehabad-road"
+    },
+    {
+        "city": "agra",
+        "area": "sadar-bazaar"
+    },
+    {
+        "city": "ahmedabad",
+        "area": "vastrapur"
+    },
+    {
+        "city": "ahmedabad",
+        "area": "navrangpura"
+    },
+    {
+        "city": "ahmedabad",
+        "area": "maninagar"
+    },
+    {
+        "city": "ahmedabad",
+        "area": "maninaga"
+    },
+    {
+        "city": "ahmedabad",
+        "area": "ambli"
+    },
+    {
+        "city": "ahmedabad",
+        "area": "isanpur"
+    },
+    {
+        "city": "ahmedabad",
+        "area": "ambawadi"
+    },
+    {
+        "city": "ahmedabad",
+        "area": "gurukul"
+    },
+    {
+        "city": "ahmedabad",
+        "area": "gota"
+    },
+    {
+        "city": "ahmedabad",
+        "area": "prahlad-nagar"
+    },
+    {
+        "city": "ahmedabad",
+        "area": "sg-highway"
+    },
+    {
+        "city": "ahmedabad",
+        "area": "thaltej"
+    },
+    {
+        "city": "ahmedabad",
+        "area": "gift-city"
+    },
+    {
+        "city": "ahmedabad",
+        "area": "satellite"
+    },
+    {
+        "city": "ahmedabad",
+        "area": "chandkheda"
+    },
+    {
+        "city": "ajmer",
+        "area": "shastri-nagar"
+    },
+    {
+        "city": "ajmer",
+        "area": "vaishali-nagar"
+    },
+    {
+        "city": "ajmer",
+        "area": "kishangarh"
+    },
+    {
+        "city": "ajmer",
+        "area": "haribhau"
+    },
+    {
+        "city": "ajmer",
+        "area": "ajay-nagar"
+    },
+    {
+        "city": "ajmer",
+        "area": "panchsheel-nagar"
+    },
+    {
+        "city": "ajmer",
+        "area": "beawar-road"
+    },
+    {
+        "city": "ajmer",
+        "area": "kayad"
+    },
+    {
+        "city": "ajmer",
+        "area": "ganpati-nagar"
+    },
+    {
+        "city": "allahabad",
+        "area": "phaphamau"
+    },
+    {
+        "city": "allahabad",
+        "area": "jhalwa"
+    },
+    {
+        "city": "allahabad",
+        "area": "bamraul"
+    },
+    {
+        "city": "allahabad",
+        "area": "jhusi"
+    },
+    {
+        "city": "allahabad",
+        "area": "naini"
+    },
+    {
+        "city": "allahabad",
+        "area": "lukarganj"
+    },
+    {
+        "city": "allahabad",
+        "area": "gauhania"
+    },
+    {
+        "city": "allahabad",
+        "area": "dandi"
+    },
+    {
+        "city": "allahabad",
+        "area": "ambedkar-nagar"
+    },
+    {
+        "city": "allahabad",
+        "area": "kalindipuram"
+    },
+    {
+        "city": "amritsar",
+        "area": "new-amritsar"
+    },
+    {
+        "city": "amritsar",
+        "area": "batala-road"
+    },
+    {
+        "city": "amritsar",
+        "area": "grand-trunk-road"
+    },
+    {
+        "city": "amritsar",
+        "area": "preet-nagar"
+    },
+    {
+        "city": "amritsar",
+        "area": "airport-road"
+    },
+    {
+        "city": "amritsar",
+        "area": "aman-avenue"
+    },
+    {
+        "city": "amritsar",
+        "area": "batala-road-khanna-nagar"
+    },
+    {
+        "city": "amritsar",
+        "area": "putligarh"
+    },
+    {
+        "city": "amritsar",
+        "area": "green-field-avenue"
+    },
+    {
+        "city": "amritsar",
+        "area": "ranjeet-avenue"
+    },
+    {
+        "city": "andheri",
+        "area": "versova"
+    },
+    {
+        "city": "andheri",
+        "area": "lokhandwala"
+    },
+    {
+        "city": "andheri",
+        "area": "andheri"
+    },
+    {
+        "city": "andheri",
+        "area": "jogeshwari"
+    },
+    {
+        "city": "bangalore",
+        "area": "shivaji-nagar"
+    },
+    {
+        "city": "bangalore",
+        "area": "sadashiva-nagar"
+    },
+    {
+        "city": "bangalore",
+        "area": "frazer-town"
+    },
+    {
+        "city": "bangalore",
+        "area": "indira-nagar"
+    },
+    {
+        "city": "bangalore",
+        "area": "electronic-city"
+    },
+    {
+        "city": "bangalore",
+        "area": "marathahali"
+    },
+    {
+        "city": "bangalore",
+        "area": "koramangala"
+    },
+    {
+        "city": "bangalore",
+        "area": "whitefield"
+    },
+    {
+        "city": "bangalore",
+        "area": "malleshwaram"
+    },
+    {
+        "city": "bangalore",
+        "area": "marathahalli"
+    },
+    {
+        "city": "bangalore",
+        "area": "jp-nagar"
+    },
+    {
+        "city": "bangalore",
+        "area": "hsr-layout"
+    },
+    {
+        "city": "bangalore",
+        "area": "rajaji-nagar"
+    },
+    {
+        "city": "bangalore",
+        "area": "hebbal"
+    },
+    {
+        "city": "bangalore",
+        "area": "btm-layout"
+    },
+    {
+        "city": "bangalore",
+        "area": "sarjapur-road"
+    },
+    {
+        "city": "bangalore",
+        "area": "indiranagar"
+    },
+    {
+        "city": "bangalore",
+        "area": "rajajinagar"
+    },
+    {
+        "city": "bangalore",
+        "area": "vijay-nagar"
+    },
+    {
+        "city": "bangalore",
+        "area": "kasturba-road"
+    },
+    {
+        "city": "bangalore",
+        "area": "madiwala"
+    },
+    {
+        "city": "bangalore",
+        "area": "jayanagar"
+    },
+    {
+        "city": "bangalore",
+        "area": "basavanagudi"
+    },
+    {
+        "city": "bangalore",
+        "area": "mg-road"
+    },
+    {
+        "city": "bhopal",
+        "area": "bawadia-kalan"
+    },
+    {
+        "city": "bhopal",
+        "area": "ayodhya-bypass"
+    },
+    {
+        "city": "bhopal",
+        "area": "katara-hills"
+    },
+    {
+        "city": "bhopal",
+        "area": "airport-road"
+    },
+    {
+        "city": "bhopal",
+        "area": "awadhpuri"
+    },
+    {
+        "city": "bhopal",
+        "area": "arera-colony"
+    },
+    {
+        "city": "bhopal",
+        "area": "bagmugaliya"
+    },
+    {
+        "city": "bhopal",
+        "area": "piplani"
+    },
+    {
+        "city": "bhopal",
+        "area": "misrod"
+    },
+    {
+        "city": "bhopal",
+        "area": "saket-nagar"
+    },
+    {
+        "city": "bhopal",
+        "area": "rohit-nagar"
+    },
+    {
+        "city": "bhopal",
+        "area": "ashoka-garden"
+    },
+    {
+        "city": "bhopal",
+        "area": "kolar-road"
+    },
+    {
+        "city": "bhopal",
+        "area": "karond"
+    },
+    {
+        "city": "bhubaneswar",
+        "area": "railway-station"
+    },
+    {
+        "city": "bhubaneswar",
+        "area": "patia"
+    },
+    {
+        "city": "bhubaneswar",
+        "area": "sundarpada"
+    },
+    {
+        "city": "bhubaneswar",
+        "area": "tamando"
+    },
+    {
+        "city": "bhubaneswar",
+        "area": "hanspal"
+    },
+    {
+        "city": "bhubaneswar",
+        "area": "kalinga-nagar"
+    },
+    {
+        "city": "bhubaneswar",
+        "area": "raghunathpur"
+    },
+    {
+        "city": "bhubaneswar",
+        "area": "bani-bihar"
+    },
+    {
+        "city": "bhubaneswar",
+        "area": "kalinga-vihar"
+    },
+    {
+        "city": "bhubaneswar",
+        "area": "khandagiri"
+    },
+    {
+        "city": "bhubaneswar",
+        "area": "chandrasekharpur"
+    },
+    {
+        "city": "bhubaneswar",
+        "area": "master-canteen"
+    },
+    {
+        "city": "bhubaneswar",
+        "area": "patrapada"
+    },
+    {
+        "city": "chandigarh",
+        "area": "sector-5-chandigarh"
+    },
+    {
+        "city": "chandigarh",
+        "area": "sector-8-chandigarh"
+    },
+    {
+        "city": "chandigarh",
+        "area": "sector-9-chandigarh"
+    },
+    {
+        "city": "chandigarh",
+        "area": "sector-10-chandigarh"
+    },
+    {
+        "city": "chandigarh",
+        "area": "sector-11-chandigarh"
+    },
+    {
+        "city": "chandigarh",
+        "area": "sector-16-chandigarh"
+    },
+    {
+        "city": "chandigarh",
+        "area": "sector-17-chandigarh"
+    },
+    {
+        "city": "chandigarh",
+        "area": "sector-33-chandigarh"
+    },
+    {
+        "city": "chandigarh",
+        "area": "sector-44-chandigarh"
+    },
+    {
+        "city": "chandigarh",
+        "area": "sector-69-chandigarh"
+    },
+    {
+        "city": "chandigarh",
+        "area": "sector-45-chandigarh"
+    },
+    {
+        "city": "chandigarh",
+        "area": "sector-22-chandigarh"
+    },
+    {
+        "city": "chandigarh",
+        "area": "industrial-area"
+    },
+    {
+        "city": "chandigarh",
+        "area": "panchkula"
+    },
+    {
+        "city": "chandigarh",
+        "area": "atawa-chock"
+    },
+    {
+        "city": "chennai",
+        "area": "teynampet"
+    },
+    {
+        "city": "chennai",
+        "area": "vadapalani"
+    },
+    {
+        "city": "chennai",
+        "area": "boat-club"
+    },
+    {
+        "city": "chennai",
+        "area": "adyar"
+    },
+    {
+        "city": "chennai",
+        "area": "kotturpuram"
+    },
+    {
+        "city": "chennai",
+        "area": "basant-nagar"
+    },
+    {
+        "city": "chennai",
+        "area": "adambakkam"
+    },
+    {
+        "city": "chennai",
+        "area": "anna-nagar"
+    },
+    {
+        "city": "chennai",
+        "area": "besant-nagar"
+    },
+    {
+        "city": "chennai",
+        "area": "ra-puram"
+    },
+    {
+        "city": "chennai",
+        "area": "mylapore"
+    },
+    {
+        "city": "chennai",
+        "area": "nungambakkam"
+    },
+    {
+        "city": "coimbatore",
+        "area": "singanallu"
+    },
+    {
+        "city": "coimbatore",
+        "area": "gandhipuram"
+    },
+    {
+        "city": "coimbatore",
+        "area": "trichy-road"
+    },
+    {
+        "city": "coimbatore",
+        "area": "kalapatti"
+    },
+    {
+        "city": "dehradun",
+        "area": "malsi"
+    },
+    {
+        "city": "dehradun",
+        "area": "jakhan"
+    },
+    {
+        "city": "dehradun",
+        "area": "race-course"
+    },
+    {
+        "city": "dehradun",
+        "area": "sahastradhara"
+    },
+    {
+        "city": "dehradun",
+        "area": "gms-road"
+    },
+    {
+        "city": "dehradun",
+        "area": "prem-nagar"
+    },
+    {
+        "city": "dehradun",
+        "area": "bhaniawala"
+    },
+    {
+        "city": "dehradun",
+        "area": "vikasnagar"
+    },
+    {
+        "city": "dehradun",
+        "area": "vasant-vihar"
+    },
+    {
+        "city": "dehradun",
+        "area": "rajpur-road"
+    },
+    {
+        "city": "dehradun",
+        "area": "kulhan"
+    },
+    {
+        "city": "delhi",
+        "area": "new-usmanpu"
+    },
+    {
+        "city": "delhi",
+        "area": "laxmi-nagar"
+    },
+    {
+        "city": "delhi",
+        "area": "adarsh-nagar"
+    },
+    {
+        "city": "delhi",
+        "area": "daryaganj"
+    },
+    {
+        "city": "delhi",
+        "area": "sorojini"
+    },
+    {
+        "city": "delhi",
+        "area": "saket"
+    },
+    {
+        "city": "delhi",
+        "area": "jhandewalan"
+    },
+    {
+        "city": "delhi",
+        "area": "shastri-nagar"
+    },
+    {
+        "city": "delhi",
+        "area": "rail-bhawan"
+    },
+    {
+        "city": "delhi",
+        "area": "naveen-shahdara"
+    },
+    {
+        "city": "delhi",
+        "area": "dwarka"
+    },
+    {
+        "city": "delhi",
+        "area": "paharganj"
+    },
+    {
+        "city": "delhi",
+        "area": "kishanganj"
+    },
+    {
+        "city": "delhi",
+        "area": "yamuna-vihar"
+    },
+    {
+        "city": "delhi",
+        "area": "rajender-nagar"
+    },
+    {
+        "city": "delhi",
+        "area": "new-delhi"
+    },
+    {
+        "city": "delhi",
+        "area": "karol-bagh"
+    },
+    {
+        "city": "delhi",
+        "area": "defence-colony"
+    },
+    {
+        "city": "delhi",
+        "area": "golf-links"
+    },
+    {
+        "city": "delhi",
+        "area": "janakpuri"
+    },
+    {
+        "city": "delhi",
+        "area": "ncr"
+    },
+    {
+        "city": "delhi",
+        "area": "civil-lines"
+    },
+    {
+        "city": "delhi",
+        "area": "rohini"
+    },
+    {
+        "city": "delhi",
+        "area": "india-gate"
+    },
+    {
+        "city": "faridabad",
+        "area": "ashoka-enclave"
+    },
+    {
+        "city": "faridabad",
+        "area": "surajkund"
+    },
+    {
+        "city": "faridabad",
+        "area": "sector-15"
+    },
+    {
+        "city": "faridabad",
+        "area": "sector-21"
+    },
+    {
+        "city": "faridabad",
+        "area": "sector-14"
+    },
+    {
+        "city": "goa",
+        "area": "anjuna"
+    },
+    {
+        "city": "goa",
+        "area": "north-goa"
+    },
+    {
+        "city": "goa",
+        "area": "candolim"
+    },
+    {
+        "city": "goa",
+        "area": "panjim"
+    },
+    {
+        "city": "goa",
+        "area": "calangute"
+    },
+    {
+        "city": "goa",
+        "area": "arambol"
+    },
+    {
+        "city": "goa",
+        "area": "baga"
+    },
+    {
+        "city": "goa",
+        "area": "dona-paula"
+    },
+    {
+        "city": "goa",
+        "area": "colva"
+    },
+    {
+        "city": "goa",
+        "area": "vasco"
+    },
+    {
+        "city": "goa",
+        "area": "ponda"
+    },
+    {
+        "city": "goa",
+        "area": "margao"
+    },
+    {
+        "city": "goa",
+        "area": "porvorim"
+    },
+    {
+        "city": "goa",
+        "area": "panaji"
+    },
+    {
+        "city": "goa",
+        "area": "palolem"
+    },
+    {
+        "city": "goa",
+        "area": "palolem-beach"
+    },
+    {
+        "city": "gurgaon",
+        "area": "dlf-cyber-city"
+    },
+    {
+        "city": "gurgaon",
+        "area": "south-city"
+    },
+    {
+        "city": "gurgaon",
+        "area": "sohna-road"
+    },
+    {
+        "city": "gurgaon",
+        "area": "palam-vihar"
+    },
+    {
+        "city": "gurgaon",
+        "area": "mg-road"
+    },
+    {
+        "city": "gurgaon",
+        "area": "sushant-lok"
+    },
+    {
+        "city": "gurgaon",
+        "area": "south-city-2"
+    },
+    {
+        "city": "gurgaon",
+        "area": "nirvana-country"
+    },
+    {
+        "city": "gurgaon",
+        "area": "sector-82"
+    },
+    {
+        "city": "gurgaon",
+        "area": "udyog-vihar"
+    },
+    {
+        "city": "gurgaon",
+        "area": "sector-54"
+    },
+    {
+        "city": "gurgaon",
+        "area": "sector-23"
+    },
+    {
+        "city": "gurgaon",
+        "area": "sector-57"
+    },
+    {
+        "city": "gurgaon",
+        "area": "cyber-city"
+    },
+    {
+        "city": "guwahati",
+        "area": "lokhra"
+    },
+    {
+        "city": "guwahati",
+        "area": "vip-road"
+    },
+    {
+        "city": "guwahati",
+        "area": "ulubari"
+    },
+    {
+        "city": "guwahati",
+        "area": "jalukbari"
+    },
+    {
+        "city": "guwahati",
+        "area": "narengi-tinali"
+    },
+    {
+        "city": "guwahati",
+        "area": "beltola"
+    },
+    {
+        "city": "guwahati",
+        "area": "six-mile"
+    },
+    {
+        "city": "guwahati",
+        "area": "kahilipara"
+    },
+    {
+        "city": "guwahati",
+        "area": "bhangagarh"
+    },
+    {
+        "city": "hyderabad",
+        "area": "amberpet"
+    },
+    {
+        "city": "hyderabad",
+        "area": "kondapur"
+    },
+    {
+        "city": "hyderabad",
+        "area": "kothaguda"
+    },
+    {
+        "city": "hyderabad",
+        "area": "madhapur"
+    },
+    {
+        "city": "hyderabad",
+        "area": "manikonda"
+    },
+    {
+        "city": "hyderabad",
+        "area": "kukatpally"
+    },
+    {
+        "city": "hyderabad",
+        "area": "jubilee-hills"
+    },
+    {
+        "city": "hyderabad",
+        "area": "gachibowli"
+    },
+    {
+        "city": "hyderabad",
+        "area": "nallagandla"
+    },
+    {
+        "city": "hyderabad",
+        "area": "dilsukhnagar"
+    },
+    {
+        "city": "hyderabad",
+        "area": "banjara-hills"
+    },
+    {
+        "city": "hyderabad",
+        "area": "kbr-park-road"
+    },
+    {
+        "city": "hyderabad",
+        "area": "hitech-city"
+    },
+    {
+        "city": "hyderabad",
+        "area": "kachiguda"
+    },
+    {
+        "city": "hyderabad",
+        "area": "char-minar"
+    },
+    {
+        "city": "hyderabad",
+        "area": "balanagar"
+    },
+    {
+        "city": "indore",
+        "area": "super"
+    },
+    {
+        "city": "indore",
+        "area": "silicon-city"
+    },
+    {
+        "city": "indore",
+        "area": "ab-road"
+    },
+    {
+        "city": "indore",
+        "area": "poes-garden"
+    },
+    {
+        "city": "indore",
+        "area": "mayakhedi"
+    },
+    {
+        "city": "indore",
+        "area": "omaxe-city"
+    },
+    {
+        "city": "indore",
+        "area": "rau"
+    },
+    {
+        "city": "indore",
+        "area": "bengali-square"
+    },
+    {
+        "city": "indore",
+        "area": "ujjain-road"
+    },
+    {
+        "city": "indore",
+        "area": "khandwa-road"
+    },
+    {
+        "city": "indore",
+        "area": "bijalpur"
+    },
+    {
+        "city": "indore",
+        "area": "limbodi"
+    },
+    {
+        "city": "indore",
+        "area": "talawali-chanda"
+    },
+    {
+        "city": "indore",
+        "area": "vijay-nagar"
+    },
+    {
+        "city": "indore",
+        "area": "mahalakshmi-nagar"
+    },
+    {
+        "city": "indore",
+        "area": "nipania"
+    },
+    {
+        "city": "jaipur",
+        "area": "jagatpura"
+    },
+    {
+        "city": "jaipur",
+        "area": "civil-lines"
+    },
+    {
+        "city": "jaipur",
+        "area": "vaishali"
+    },
+    {
+        "city": "jaipur",
+        "area": "ajmer-road"
+    },
+    {
+        "city": "jaipur",
+        "area": "jhotwara"
+    },
+    {
+        "city": "jaipur",
+        "area": "pratap-nagar"
+    },
+    {
+        "city": "jaipur",
+        "area": "mansarovar"
+    },
+    {
+        "city": "jaipur",
+        "area": "vidyadhar-nagar"
+    },
+    {
+        "city": "jaipur",
+        "area": "muralipura"
+    },
+    {
+        "city": "jaipur",
+        "area": "kalwar-road"
+    },
+    {
+        "city": "jaipur",
+        "area": "malviya-nagar"
+    },
+    {
+        "city": "jalandhar",
+        "area": "model-town"
+    },
+    {
+        "city": "jalandhar",
+        "area": "urban-estate"
+    },
+    {
+        "city": "jalandhar",
+        "area": "gtb-nagar"
+    },
+    {
+        "city": "jalandhar",
+        "area": "pholriwal"
+    },
+    {
+        "city": "jodhpur",
+        "area": "new-pali-road"
+    },
+    {
+        "city": "jodhpur",
+        "area": "sangariya"
+    },
+    {
+        "city": "jodhpur",
+        "area": "dps-circle"
+    },
+    {
+        "city": "jodhpur",
+        "area": "station-road"
+    },
+    {
+        "city": "jodhpur",
+        "area": "aiims-road"
+    },
+    {
+        "city": "jodhpur",
+        "area": "shashtri-nagar"
+    },
+    {
+        "city": "kalyan",
+        "area": "khadakpada"
+    },
+    {
+        "city": "kalyan",
+        "area": "dombivli"
+    },
+    {
+        "city": "kalyan",
+        "area": "adharwadi"
+    },
+    {
+        "city": "kalyan",
+        "area": "bhoirwadi"
+    },
+    {
+        "city": "kalyan",
+        "area": "gauripada"
+    },
+    {
+        "city": "kalyan",
+        "area": "badalpur"
+    },
+    {
+        "city": "kalyan",
+        "area": "chinchpada-gaon"
+    },
+    {
+        "city": "kalyan",
+        "area": "yogidham"
+    },
+    {
+        "city": "kalyan",
+        "area": "godrej-hill"
+    },
+    {
+        "city": "kalyan",
+        "area": "vijay-nagar"
+    },
+    {
+        "city": "kochi",
+        "area": "aluva"
+    },
+    {
+        "city": "kochi",
+        "area": "edappally"
+    },
+    {
+        "city": "kochi",
+        "area": "kadavanthra"
+    },
+    {
+        "city": "kochi",
+        "area": "kakkanad"
+    },
+    {
+        "city": "kochi",
+        "area": "marine-drive"
+    },
+    {
+        "city": "kochi",
+        "area": "kaloor"
+    },
+    {
+        "city": "kochi",
+        "area": "palarivattom"
+    },
+    {
+        "city": "kolkata",
+        "area": "new-town"
+    },
+    {
+        "city": "kolkata",
+        "area": "rajarhat"
+    },
+    {
+        "city": "kolkata",
+        "area": "howrah"
+    },
+    {
+        "city": "kolkata",
+        "area": "tollygunge"
+    },
+    {
+        "city": "kolkata",
+        "area": "ndrani-park"
+    },
+    {
+        "city": "kolkata",
+        "area": "rajabagan"
+    },
+    {
+        "city": "kolkata",
+        "area": "bhowanipore"
+    },
+    {
+        "city": "kolkata",
+        "area": "ballygunge"
+    },
+    {
+        "city": "kolkata",
+        "area": "joke"
+    },
+    {
+        "city": "kolkata",
+        "area": "jadavpur"
+    },
+    {
+        "city": "kolkata",
+        "area": "dumdum"
+    },
+    {
+        "city": "kolkata",
+        "area": "alipore"
+    },
+    {
+        "city": "kolkata",
+        "area": "barasa"
+    },
+    {
+        "city": "kota",
+        "area": "ridhi-sidhi-nagar"
+    },
+    {
+        "city": "kota",
+        "area": "kunhari"
+    },
+    {
+        "city": "kota",
+        "area": "rk-puram"
+    },
+    {
+        "city": "kota",
+        "area": "mahavir-nagar"
+    },
+    {
+        "city": "lucknow",
+        "area": "alambagh"
+    },
+    {
+        "city": "lucknow",
+        "area": "indira-nagar"
+    },
+    {
+        "city": "lucknow",
+        "area": "vikas-nagar"
+    },
+    {
+        "city": "lucknow",
+        "area": "jankipuram"
+    },
+    {
+        "city": "lucknow",
+        "area": "charbagh"
+    },
+    {
+        "city": "lucknow",
+        "area": "aliganj"
+    },
+    {
+        "city": "lucknow",
+        "area": "amar-shaheed-path"
+    },
+    {
+        "city": "lucknow",
+        "area": "chinhat"
+    },
+    {
+        "city": "lucknow",
+        "area": "gomti-nagar"
+    },
+    {
+        "city": "lucknow",
+        "area": "faizabad-road"
+    },
+    {
+        "city": "lucknow",
+        "area": "hazratganj"
+    },
+    {
+        "city": "lucknow",
+        "area": "mahanagar"
+    },
+    {
+        "city": "ludhiana",
+        "area": "chandigarh-road"
+    },
+    {
+        "city": "ludhiana",
+        "area": "pakhowal-road"
+    },
+    {
+        "city": "ludhiana",
+        "area": "hambra-road"
+    },
+    {
+        "city": "ludhiana",
+        "area": "sahnewal"
+    },
+    {
+        "city": "ludhiana",
+        "area": "basant-avenue"
+    },
+    {
+        "city": "ludhiana",
+        "area": "sangowal"
+    },
+    {
+        "city": "ludhiana",
+        "area": "janta-nagar"
+    },
+    {
+        "city": "ludhiana",
+        "area": "vishal-nagar"
+    },
+    {
+        "city": "ludhiana",
+        "area": "barewal-road"
+    },
+    {
+        "city": "ludhiana",
+        "area": "model-town"
+    },
+    {
+        "city": "ludhiana",
+        "area": "habowal-kalan"
+    },
+    {
+        "city": "meerut",
+        "area": "saket"
+    },
+    {
+        "city": "meerut",
+        "area": "mawana"
+    },
+    {
+        "city": "meerut",
+        "area": "ganga-nagar"
+    },
+    {
+        "city": "meerut",
+        "area": "jagriti-vihar"
+    },
+    {
+        "city": "meerut",
+        "area": "defence-colony"
+    },
+    {
+        "city": "meerut",
+        "area": "kesharganj"
+    },
+    {
+        "city": "mumbai",
+        "area": "chembur"
+    },
+    {
+        "city": "mumbai",
+        "area": "worli"
+    },
+    {
+        "city": "mumbai",
+        "area": "parel"
+    },
+    {
+        "city": "mumbai",
+        "area": "bhayandar"
+    },
+    {
+        "city": "mumbai",
+        "area": "andheri"
+    },
+    {
+        "city": "mumbai",
+        "area": "uran"
+    },
+    {
+        "city": "mumbai",
+        "area": "kurla"
+    },
+    {
+        "city": "mumbai",
+        "area": "bandra"
+    },
+    {
+        "city": "mumbai",
+        "area": "goregaon"
+    },
+    {
+        "city": "mumbai",
+        "area": "santacruz"
+    },
+    {
+        "city": "mumbai",
+        "area": "bkc"
+    },
+    {
+        "city": "mumbai",
+        "area": "mira-road"
+    },
+    {
+        "city": "mumbai",
+        "area": "marine-drive"
+    },
+    {
+        "city": "mumbai",
+        "area": "colaba"
+    },
+    {
+        "city": "mumbai",
+        "area": "borivali"
+    },
+    {
+        "city": "mumbai",
+        "area": "malad"
+    },
+    {
+        "city": "mumbai",
+        "area": "church-gate"
+    },
+    {
+        "city": "mumbai",
+        "area": "juhu"
+    },
+    {
+        "city": "mumbai",
+        "area": "powai"
+    },
+    {
+        "city": "mysore",
+        "area": "bugathagalli"
+    },
+    {
+        "city": "mysore",
+        "area": "dattagalli"
+    },
+    {
+        "city": "mysore",
+        "area": "vijaynagar"
+    },
+    {
+        "city": "mysore",
+        "area": "bogadi-road"
+    },
+    {
+        "city": "mysore",
+        "area": "yadavgiri"
+    },
+    {
+        "city": "mysore",
+        "area": "metagalli"
+    },
+    {
+        "city": "mysore",
+        "area": "kuvempu-nagar"
+    },
+    {
+        "city": "mysore",
+        "area": "ring-road"
+    },
+    {
+        "city": "mysore",
+        "area": "ilavala-hobli"
+    },
+    {
+        "city": "mysore",
+        "area": "krs-road"
+    },
+    {
+        "city": "mysore",
+        "area": "bogadhi"
+    },
+    {
+        "city": "mysore",
+        "area": "jp-nagar"
+    },
+    {
+        "city": "nagpur",
+        "area": "laxminagar"
+    },
+    {
+        "city": "nagpur",
+        "area": "friends-colony"
+    },
+    {
+        "city": "nagpur",
+        "area": "manewada"
+    },
+    {
+        "city": "nagpur",
+        "area": "mihan"
+    },
+    {
+        "city": "nagpur",
+        "area": "narendra-naga"
+    },
+    {
+        "city": "mumbai",
+        "area": "koparkhairane"
+    },
+    {
+        "city": "mumbai",
+        "area": "airoli"
+    },
+    {
+        "city": "mumbai",
+        "area": "vashi"
+    },
+    {
+        "city": "mumbai",
+        "area": "kamothe"
+    },
+    {
+        "city": "mumbai",
+        "area": "taloja"
+    },
+    {
+        "city": "mumbai",
+        "area": "ulwe"
+    },
+    {
+        "city": "mumbai",
+        "area": "seawoods"
+    },
+    {
+        "city": "mumbai",
+        "area": "belapur"
+    },
+    {
+        "city": "mumbai",
+        "area": "kharghar"
+    },
+    {
+        "city": "mumbai",
+        "area": "panvel"
+    },
+    {
+        "city": "noida",
+        "area": "sector-55"
+    },
+    {
+        "city": "noida",
+        "area": "sector-75"
+    },
+    {
+        "city": "noida",
+        "area": "sector-18"
+    },
+    {
+        "city": "noida",
+        "area": "sector-39"
+    },
+    {
+        "city": "noida",
+        "area": "golf-course"
+    },
+    {
+        "city": "noida",
+        "area": "sector-47"
+    },
+    {
+        "city": "noida",
+        "area": "sector-19"
+    },
+    {
+        "city": "noida",
+        "area": "sector-15"
+    },
+    {
+        "city": "noida",
+        "area": "sector-22"
+    },
+    {
+        "city": "noida",
+        "area": "sector-137"
+    },
+    {
+        "city": "patna",
+        "area": "danapur"
+    },
+    {
+        "city": "patna",
+        "area": "saguna-more"
+    },
+    {
+        "city": "patna",
+        "area": "gola-road"
+    },
+    {
+        "city": "patna",
+        "area": "boring-road"
+    },
+    {
+        "city": "patna",
+        "area": "hajipur"
+    },
+    {
+        "city": "patna",
+        "area": "raja-bazar"
+    },
+    {
+        "city": "patna",
+        "area": "rajendra-nagar"
+    },
+    {
+        "city": "patna",
+        "area": "ashiana-nagar"
+    },
+    {
+        "city": "patna",
+        "area": "bihta"
+    },
+    {
+        "city": "patna",
+        "area": "phulwari-sharif"
+    },
+    {
+        "city": "patna",
+        "area": "kankarbagh"
+    },
+    {
+        "city": "patna",
+        "area": "punpun"
+    },
+    {
+        "city": "pune",
+        "area": "aundh"
+    },
+    {
+        "city": "pune",
+        "area": "viman-nagar"
+    },
+    {
+        "city": "pune",
+        "area": "nibm-road"
+    },
+    {
+        "city": "pune",
+        "area": "shivaji-nagar"
+    },
+    {
+        "city": "pune",
+        "area": "kharadi"
+    },
+    {
+        "city": "pune",
+        "area": "hadapsar"
+    },
+    {
+        "city": "pune",
+        "area": "senapati-bapat-road"
+    },
+    {
+        "city": "pune",
+        "area": "bharati-vidyapeeth"
+    },
+    {
+        "city": "pune",
+        "area": "vishrantwadi"
+    },
+    {
+        "city": "pune",
+        "area": "kalyani-nagar"
+    },
+    {
+        "city": "pune",
+        "area": "magarpatta-city"
+    },
+    {
+        "city": "pune",
+        "area": "koregaon-park"
+    },
+    {
+        "city": "pune",
+        "area": "wakad"
+    },
+    {
+        "city": "pune",
+        "area": "narayan-peth"
+    },
+    {
+        "city": "pune",
+        "area": "model-colony"
+    },
+    {
+        "city": "raipur",
+        "area": "kamal-vihar"
+    },
+    {
+        "city": "raipur",
+        "area": "shankar-nagar"
+    },
+    {
+        "city": "raipur",
+        "area": "naya"
+    },
+    {
+        "city": "raipur",
+        "area": "mowa"
+    },
+    {
+        "city": "raipur",
+        "area": "baloda-bazaa"
+    },
+    {
+        "city": "raipur",
+        "area": "shivanand-nagar"
+    },
+    {
+        "city": "raipur",
+        "area": "sejbahar"
+    },
+    {
+        "city": "raipur",
+        "area": "telibandha"
+    },
+    {
+        "city": "raipur",
+        "area": "saddu"
+    },
+    {
+        "city": "rajkot",
+        "area": "race-course"
+    },
+    {
+        "city": "rajkot",
+        "area": "railnagar"
+    },
+    {
+        "city": "rajkot",
+        "area": "nana-mava"
+    },
+    {
+        "city": "rajkot",
+        "area": "university-road"
+    },
+    {
+        "city": "rajkot",
+        "area": "bhakti-nagar"
+    },
+    {
+        "city": "ranchi",
+        "area": "argora"
+    },
+    {
+        "city": "ranchi",
+        "area": "hatia"
+    },
+    {
+        "city": "ranchi",
+        "area": "lalpur"
+    },
+    {
+        "city": "ranchi",
+        "area": "namkum"
+    },
+    {
+        "city": "ranchi",
+        "area": "kanke"
+    },
+    {
+        "city": "ranchi",
+        "area": "gandhi-nagar"
+    },
+    {
+        "city": "ranchi",
+        "area": "latma"
+    },
+    {
+        "city": "ranchi",
+        "area": "hinoo"
+    },
+    {
+        "city": "ranchi",
+        "area": "bit-mesra"
+    },
+    {
+        "city": "ranchi",
+        "area": "morabadi"
+    },
+    {
+        "city": "ranchi",
+        "area": "bariatu"
+    },
+    {
+        "city": "siliguri",
+        "area": "deshbandhu-para"
+    },
+    {
+        "city": "siliguri",
+        "area": "hakim-para"
+    },
+    {
+        "city": "siliguri",
+        "area": "salbari-siliguri"
+    },
+    {
+        "city": "siliguri",
+        "area": "sevoke-road"
+    },
+    {
+        "city": "siliguri",
+        "area": "matigara"
+    },
+    {
+        "city": "siliguri",
+        "area": "pradhan-nagar"
+    },
+    {
+        "city": "surat",
+        "area": "adajan"
+    },
+    {
+        "city": "surat",
+        "area": "pal"
+    },
+    {
+        "city": "surat",
+        "area": "vesu"
+    },
+    {
+        "city": "surat",
+        "area": "dumas"
+    },
+    {
+        "city": "surat",
+        "area": "bhimrad"
+    },
+    {
+        "city": "surat",
+        "area": "piplod"
+    },
+    {
+        "city": "surat",
+        "area": "althan"
+    },
+    {
+        "city": "surat",
+        "area": "bardoli"
+    },
+    {
+        "city": "surat",
+        "area": "katargam"
+    },
+    {
+        "city": "surat",
+        "area": "citylight"
+    },
+    {
+        "city": "surat",
+        "area": "kamrej"
+    },
+    {
+        "city": "surat",
+        "area": "palanpur"
+    },
+    {
+        "city": "surat",
+        "area": "jahangirabad"
+    },
+    {
+        "city": "thane",
+        "area": "mumbra"
+    },
+    {
+        "city": "thane",
+        "area": "vasant-vihar"
+    },
+    {
+        "city": "thane",
+        "area": "thane-west"
+    },
+    {
+        "city": "thane",
+        "area": "manpada"
+    },
+    {
+        "city": "thane",
+        "area": "kopri"
+    },
+    {
+        "city": "thane",
+        "area": "naupada"
+    },
+    {
+        "city": "thane",
+        "area": "wagle-industrial-estate"
+    },
+    {
+        "city": "thane",
+        "area": "majiwada"
+    },
+    {
+        "city": "udaipur",
+        "area": "hathipol"
+    },
+    {
+        "city": "udaipur",
+        "area": "jagdish-chowk"
+    },
+    {
+        "city": "udaipur",
+        "area": "bhuwana"
+    },
+    {
+        "city": "udaipur",
+        "area": "hiranmagri"
+    },
+    {
+        "city": "udaipur",
+        "area": "pratap-nagar"
+    },
+    {
+        "city": "udaipur",
+        "area": "chittor-road"
+    },
+    {
+        "city": "udaipur",
+        "area": "ganapati-nagar"
+    },
+    {
+        "city": "udaipur",
+        "area": "debari"
+    },
+    {
+        "city": "udaipur",
+        "area": "savina"
+    },
+    {
+        "city": "udaipur",
+        "area": "chetak-circle"
+    },
+    {
+        "city": "udaipur",
+        "area": "swaroop-sagar"
+    },
+    {
+        "city": "udaipur",
+        "area": "fateh-sagar"
+    },
+    {
+        "city": "udaipur",
+        "area": "badgaon"
+    },
+    {
+        "city": "udaipur",
+        "area": "airport-road"
+    },
+    {
+        "city": "udaipur",
+        "area": "gokul-village"
+    },
+    {
+        "city": "vadodara",
+        "area": "waghodia-road"
+    },
+    {
+        "city": "vadodara",
+        "area": "vasna-bhayli-road"
+    },
+    {
+        "city": "vadodara",
+        "area": "harni"
+    },
+    {
+        "city": "vadodara",
+        "area": "manjalpur"
+    },
+    {
+        "city": "vadodara",
+        "area": "alkapuri"
+    },
+    {
+        "city": "vadodara",
+        "area": "makarpura"
+    },
+    {
+        "city": "vadodara",
+        "area": "kalali"
+    },
+    {
+        "city": "vadodara",
+        "area": "subhanpura"
+    },
+    {
+        "city": "vadodara",
+        "area": "ajwa-road"
+    },
+    {
+        "city": "vadodara",
+        "area": "gorwa"
+    },
+    {
+        "city": "vadodara",
+        "area": "vadsar"
+    },
+    {
+        "city": "vadodara",
+        "area": "gotri-road"
+    },
+    {
+        "city": "vadodara",
+        "area": "gotri"
+    },
+    {
+        "city": "vadodara",
+        "area": "abhol"
+    },
+    {
+        "city": "vijayawada",
+        "area": "kanuru"
+    },
+    {
+        "city": "vijayawada",
+        "area": "kankipadu"
+    },
+    {
+        "city": "vijayawada",
+        "area": "poranki"
+    },
+    {
+        "city": "vijayawada",
+        "area": "gannavaram"
+    },
+    {
+        "city": "vijayawada",
+        "area": "guntupalli"
+    },
+    {
+        "city": "vijayawada",
+        "area": "satyanarayanapuram"
+    },
+    {
+        "city": "vijayawada",
+        "area": "gunadala"
+    },
+    {
+        "city": "vijayawada",
+        "area": "madhura-nagar"
+    },
+    {
+        "city": "vijayawada",
+        "area": "ramavarappadu"
+    },
+    {
+        "city": "vijayawada",
+        "area": "nidamanuru"
+    },
+    {
+        "city": "vizag",
+        "area": "mvp-colony"
+    },
+    {
+        "city": "vizag",
+        "area": "seethammadhara"
+    },
+    {
+        "city": "vizag",
+        "area": "gajuwaka"
+    },
+    {
+        "city": "vizag",
+        "area": "madhurawada"
+    },
+    {
+        "city": "vizag",
+        "area": "sujatha-naga"
+    },
+    {
+        "city": "vizag",
+        "area": "yendada"
+    },
+    {
+        "city": "ahmedabad",
+        "area": "science-city"
+    },
+    {
+        "city": "bangalore",
+        "area": "hsr-layout"
+    },
+    {
+        "city": "chennai",
+        "area": "adambakkam"
+    },
+    {
+        "city": "delhi",
+        "area": "vasant-kunj"
+    },
+    {
+        "city": "goa",
+        "area": "calangute"
+    },
+    {
+        "city": "hyderabad",
+        "area": "kukatpally"
+    },
+    {
+        "city": "jaipur",
+        "area": "jagatpura"
+    },
+    {
+        "city": "kolkata",
+        "area": "salt-lake"
+    },
+    {
+        "city": "mumbai",
+        "area": "worli"
+    },
+    {
+        "city": "mumbai",
+        "area": "colaba"
+    },
+    {
+        "city": "mumbai",
+        "area": "juhu"
+    },
+    {
+        "city": "mumbai",
+        "area": "andheri"
+    },
+    {
+        "city": "mumbai",
+        "area": "bandra"
+    },
+    {
+        "city": "mumbai",
+        "area": "borivali"
+    },
+    {
+        "city": "mumbai",
+        "area": "powai"
+    }
+]
